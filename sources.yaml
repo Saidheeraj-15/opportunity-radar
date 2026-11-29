@@ -1,0 +1,20 @@
+# Where the collector looks. Each source has a type:
+#   rss   - a feed (best option; Google Alerts can give you RSS feeds)
+#   links - a normal web page; the collector reads its links and keeps keyword matches
+# kind: internship | conference
+#
+# Google Alerts tip: create an alert at google.com/alerts, set "Deliver to" = RSS feed,
+# then paste the feed URL below. Lines still containing PASTE_ are skipped.
+
+sources:
+  - {name: "Google Alert: semiconductor internship India", type: rss, kind: internship, url: "PASTE_ALERT_RSS_URL_1"}
+  - {name: "Google Alert: VLSI / TCAD internship",         type: rss, kind: internship, url: "PASTE_ALERT_RSS_URL_2"}
+  - {name: "Google Alert: semiconductor conference India", type: rss, kind: conference, url: "PASTE_ALERT_RSS_URL_3"}
+  - {name: "Google Alert: Ga2O3 / power device workshop",  type: rss, kind: conference, url: "PASTE_ALERT_RSS_URL_4"}
+
+  - {name: "Internshala: VLSI",            type: links, kind: internship, url: "https://internshala.com/internships/vlsi-internship/"}
+  - {name: "Internshala: semiconductor",   type: links, kind: internship, url: "https://internshala.com/internships/semiconductor-internship/"}
+  - {name: "WikiCFP: semiconductor",       type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=semiconductor&year=f"}
+  - {name: "WikiCFP: VLSI",                type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=VLSI&year=f"}
+  - {name: "WikiCFP: power devices",        type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=power+devices&year=f"}
+  - {name: "IEEE EDS events",              type: links, kind: conference, url: "https://eds.ieee.org/conferences"}

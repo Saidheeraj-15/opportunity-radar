@@ -1,0 +1,47 @@
+# Your profile. Edit this and the fit scores change.
+# weights add up (each keyword counts once); fit is capped at 100.
+gate:   # an item must mention at least one of these, or it is dropped
+  - semiconductor
+  - vlsi
+  - microelectronic
+  - tcad
+  - ga2o3
+  - gallium oxide
+  - wide bandgap
+  - power device
+  - schottky
+  - mosfet
+  - device physics
+  - chip design
+  - integrated circuit
+fit:
+  ga2o3: 30
+  gallium oxide: 30
+  schottky: 25
+  tcad: 25
+  power device: 25
+  wide bandgap: 25
+  semiconductor device: 22
+  device simulation: 22
+  silvaco: 20
+  process integration: 15
+  compact model: 12
+  vlsi: 14
+  microelectronic: 14
+  power electronics: 10
+  mosfet: 10
+  gan: 10
+  sic: 10
+  semiconductor: 10
+  cleanroom: 8
+  fabrication: 8
+off_profile:   # things that lower fit
+  web developer: -25
+  software engineer: -20
+  marketing: -30
+  sales: -25
+  physical design: -8
+  verification: -6
+  analog layout: -8
+local_places: [hyderabad, vijayawada, guntur, amaravati, mangalagiri, visakhapatnam, vizag, andhra, tirupati]
+alert_min_fit: 45   # only alert on items at or above this fit

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opportunity radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EEF3F2; --card:#FFFFFF; --ink:#15303F; --muted:#5B7080; --line:#D3DEDC;
+  --teal:#0B6E69; --gold:#C8961B; --stretch:#8A5A00; --soft:#E2ECEA;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#10201F; --card:#172B2A; --ink:#E6F0EE; --muted:#93AAA6; --line:#2A4442; --teal:#4FC3BA; --gold:#E3B341; --stretch:#E3B341; --soft:#1F3735; }
+}
+*{box-sizing:border-box}
+html{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+body{margin:0;padding:max(1.2rem,env(safe-area-inset-top)) 1.2rem 3rem}
+main{max-width:860px;margin:0 auto}
+h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;letter-spacing:-.03em;margin:.4rem 0 .2rem;line-height:1}
+.sub{color:var(--muted);margin:0 0 1.6rem;max-width:56ch}
+.bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;cursor:pointer}
+button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-color-scheme: dark){button[aria-pressed="true"]{color:#06201e}}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.spacer{flex:1}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+li.item{display:grid;grid-template-columns:4.2rem 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
+.fit{text-align:center;line-height:1}
+.fit b{display:block;font-size:2.1rem;font-weight:800;letter-spacing:-.04em}
+.fit span{font-size:.75rem;color:var(--muted)}
+.meter{height:4px;background:var(--soft);border-radius:2px;margin-top:.5rem;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--gold)}
+.title{font-weight:600;font-size:1.08rem;line-height:1.25;color:var(--ink);text-decoration:none}
+.title:hover{text-decoration:underline;text-decoration-color:var(--teal)}
+.meta{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-top:.45rem;color:var(--muted);font-size:.88rem}
+.tag{font-weight:600;color:var(--ink)}
+.tag.apply{color:var(--teal)} .tag.stretch{color:var(--stretch)}
+.pips{letter-spacing:.12em;color:var(--gold)}
+.soon{color:var(--stretch);font-weight:600}
+.empty,.err{padding:2rem;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}
+.foot{margin-top:2rem;color:var(--muted);font-size:.85rem}
+.foot summary{cursor:pointer}
+@media (max-width:520px){li.item{grid-template-columns:3.3rem 1fr;gap:.8rem}.fit b{font-size:1.7rem}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Opportunity radar</h1>
+  <p class="sub">Internships and conferences in semiconductor devices, ranked by how well they match your work and how hard they are to get.</p>
+  <div class="bar" role="toolbar" aria-label="Filters">
+    <button data-kind="all" aria-pressed="true">All</button>
+    <button data-kind="internship" aria-pressed="false">Internships</button>
+    <button data-kind="conference" aria-pressed="false">Conferences</button>
+    <button id="doable" aria-pressed="false">Doable only</button>
+    <span class="spacer"></span>
+    <label class="sr" for="sort" style="position:absolute;left:-9999px">Sort by</label>
+    <select id="sort"><option value="priority">Best match first</option><option value="deadline">Soonest deadline</option></select>
+  </div>
+  <p id="status" class="sub" aria-live="polite"></p>
+  <ol id="list"></ol>
+  <details class="foot"><summary>Source health</summary><div id="health"></div></details>
+</main>
+<script>
+const state={kind:"all",doable:false,sort:"priority"};let DATA=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pips=d=>{const n=d<30?1:d<50?2:d<70?3:4;return "●".repeat(n)+"○".repeat(4-n)};
+function days(iso){return Math.round((new Date(iso+"T00:00:00")-new Date(new Date().toDateString()))/864e5)}
+function render(){
+  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&(!state.doable||i.difficulty<70)&&i.verdict!=="Low priority");
+  items.sort(state.sort==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):(a,b)=>b.priority-a.priority);
+  const list=$("#list");
+  if(!items.length){list.innerHTML=`<li class="empty">${DATA.updated?"Nothing matches these filters right now.":"No data yet. The first daily run will fill this in."}</li>`;return}
+  list.innerHTML=items.map(i=>{
+    const d=i.deadline?days(i.deadline):null;
+    const dl=d===null?"No deadline found":d===0?`<span class="soon">Due today</span>`:d<=7?`<span class="soon">Due in ${d} days</span>`:`Due ${i.deadline} (${d} days)`;
+    const cls=i.verdict==="Apply now"||i.verdict==="Attend"?"apply":i.verdict==="Stretch"?"stretch":"";
+    return `<li class="item"><div class="fit"><b>${i.fit}</b><span>fit</span><div class="meter"><i style="width:${i.fit}%"></i></div></div>
+    <div><a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+    <div class="meta"><span class="tag ${cls}">${esc(i.verdict)}</span><span><span class="pips" aria-hidden="true">${pips(i.difficulty)}</span> ${esc(i.difficulty_label)}</span><span>${dl}</span>${i.where?`<span>${esc(i.where)}</span>`:""}<span>${esc(i.source)}</span></div></div></li>`}).join("");
+}
+document.querySelectorAll("[data-kind]").forEach(b=>b.onclick=()=>{state.kind=b.dataset.kind;document.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("#doable").onclick=e=>{state.doable=!state.doable;e.target.setAttribute("aria-pressed",state.doable);render()};
+$("#sort").onchange=e=>{state.sort=e.target.value;render()};
+fetch("data/items.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  DATA=j;
+  $("#status").textContent=j.updated?`Last checked ${new Date(j.updated).toLocaleString()}. Scores are estimates.`:"";
+  const h=Object.entries(j.sources||{});
+  $("#health").innerHTML=h.length?h.map(([k,v])=>`<p>${v.ok?"Working":"Failing"}: ${esc(k)}${v.ok?` (${v.seen} items read)`:` (${esc(v.error)})`}</p>`).join(""):"<p>No sources checked yet.</p>";
+  render();
+}).catch(()=>{$("#list").innerHTML=`<li class="err">Couldn’t load data/items.json. If you opened this file directly, serve it from GitHub Pages or run <code>python -m http.server</code> in the docs folder.</li>`});
+</script>
+</body>
+</html>
