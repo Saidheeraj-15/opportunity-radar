@@ -9,93 +9,239 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#EEF3F2; --card:#FFFFFF; --ink:#15303F; --muted:#5B7080; --line:#D3DEDC;
-  --teal:#0B6E69; --gold:#C8961B; --stretch:#8A5A00; --soft:#E2ECEA;
+  --paper:#F5F8F7; --ink:#16303D; --muted:#667C8B; --line:#E0E8E6; --teal:#0B6E69; --gold:#B07C0A;
+  --tint:#E6F1EF; --tint2:#F7EFD9; --btn:#FFFFFF;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --paper:#10201F; --card:#172B2A; --ink:#E6F0EE; --muted:#93AAA6; --line:#2A4442; --teal:#4FC3BA; --gold:#E3B341; --stretch:#E3B341; --soft:#1F3735; }
+  :root{ --paper:#101F1E; --ink:#E6F0EE; --muted:#93AAA6; --line:#243B39; --teal:#4FC3BA; --gold:#E3B341; --tint:#1B3533; --tint2:#3A3015; --btn:#172B2A; }
 }
 *{box-sizing:border-box}
-html{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
-body{margin:0;padding:max(1.2rem,env(safe-area-inset-top)) 1.2rem 3rem}
-main{max-width:860px;margin:0 auto}
-h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;letter-spacing:-.03em;margin:.4rem 0 .2rem;line-height:1}
-.sub{color:var(--muted);margin:0 0 1.6rem;max-width:56ch}
-.bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
-button,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;cursor:pointer}
-button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
-@media (prefers-color-scheme: dark){button[aria-pressed="true"]{color:#06201e}}
-button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
+body{margin:0;padding:max(2rem,env(safe-area-inset-top)) 1.5rem 5rem}
+main{max-width:760px;margin:0 auto}
+header{display:flex;gap:1.5rem;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+h1{font-size:clamp(2.1rem,6vw,3.2rem);font-weight:800;letter-spacing:-.035em;margin:0;line-height:1.05}
+.sub{color:var(--muted);margin:.7rem 0 0;max-width:46ch}
+button,select{font:inherit;color:var(--ink);background:var(--btn);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#refresh{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+@media (prefers-color-scheme: dark){#refresh{color:#06201e}}
+#refresh svg{width:1rem;height:1rem}
+#refresh.busy svg{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){#refresh.busy svg{animation:none}}
+.status{color:var(--muted);font-size:.92rem;margin:1.6rem 0 0;min-height:1.4em}
+.status a,.link{color:var(--teal);cursor:pointer;background:none;border:0;padding:0;text-decoration:underline;font:inherit;border-radius:0}
+.summary{font-size:1.15rem;margin:.4rem 0 2rem}
+.summary b{color:var(--teal)}
+.bar{display:flex;gap:.4rem;align-items:center;margin-bottom:.6rem;flex-wrap:wrap}
+.tab{border-color:transparent;background:none;color:var(--muted);padding:.45rem .9rem}
+.tab[aria-pressed="true"]{background:var(--tint);color:var(--ink);font-weight:600}
 .spacer{flex:1}
-ol{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
-li.item{display:grid;grid-template-columns:4.2rem 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem}
-.fit{text-align:center;line-height:1}
-.fit b{display:block;font-size:2.1rem;font-weight:800;letter-spacing:-.04em}
-.fit span{font-size:.75rem;color:var(--muted)}
-.meter{height:4px;background:var(--soft);border-radius:2px;margin-top:.5rem;overflow:hidden}
-.meter i{display:block;height:100%;background:var(--gold)}
-.title{font-weight:600;font-size:1.08rem;line-height:1.25;color:var(--ink);text-decoration:none}
-.title:hover{text-decoration:underline;text-decoration-color:var(--teal)}
-.meta{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-top:.45rem;color:var(--muted);font-size:.88rem}
-.tag{font-weight:600;color:var(--ink)}
-.tag.apply{color:var(--teal)} .tag.stretch{color:var(--stretch)}
-.pips{letter-spacing:.12em;color:var(--gold)}
-.note{margin:.55rem 0 0;font-size:.88rem;color:var(--muted);max-width:62ch}
-.soon{color:var(--stretch);font-weight:600}
-.empty,.err{padding:2rem;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}
-.foot{margin-top:2rem;color:var(--muted);font-size:.85rem}
-.foot summary{cursor:pointer}
-@media (max-width:520px){li.item{grid-template-columns:3.3rem 1fr;gap:.8rem}.fit b{font-size:1.7rem}}
+select{border-color:transparent;background:none;color:var(--muted);padding:.45rem .6rem}
+ol{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:4.5rem 1fr auto;gap:0 1.4rem;align-items:start;padding:1.5rem 0;border-top:1px solid var(--line)}
+.when{text-align:left;line-height:1.1}
+.when b{display:block;font-size:1.7rem;font-weight:800;letter-spacing:-.03em}
+.when small{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;margin-top:.2rem}
+.when .rel{display:block;color:var(--muted);font-size:.82rem;margin-top:.35rem}
+.when.urgent b,.when.urgent .rel{color:var(--gold)}
+.title{font-weight:600;font-size:1.12rem;line-height:1.3;color:var(--ink);text-decoration:none;display:inline}
+.title:hover{text-decoration:underline;text-decoration-color:var(--teal);text-underline-offset:3px}
+.meta{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;color:var(--muted);font-size:.9rem}
+.pill{font-weight:600;font-size:.82rem;padding:.12rem .65rem;border-radius:999px;background:var(--tint2);color:var(--ink)}
+.pill.go{background:var(--tint);color:var(--teal)}
+.pill.go:before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--teal);margin-right:.4rem}
+.fit{text-align:right;line-height:1.1}
+.fit b{font-size:1.15rem}
+.fit small{display:block;color:var(--muted);font-size:.78rem}
+details{margin-top:.7rem;color:var(--muted);font-size:.9rem}
+summary{cursor:pointer;width:max-content;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:" +"}
+details[open] summary:after{content:" −"}
+details p{margin:.5rem 0 0;max-width:58ch}
+.more{display:block;margin:1.5rem auto 0}
+.empty{padding:2.5rem 0;color:var(--muted);border-top:1px solid var(--line)}
+.foot{margin-top:3rem;color:var(--muted);font-size:.88rem}
+.foot summary{width:auto}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);max-width:30rem;padding:1.6rem}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h2{margin:0 0 .6rem;font-size:1.25rem}
+dialog ol{padding-left:1.2rem;list-style:decimal;color:var(--muted);font-size:.92rem}
+dialog li{margin:.3rem 0}
+dialog input{width:100%;font:inherit;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--line);background:var(--btn);color:var(--ink);margin:.8rem 0}
+.row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+@media (max-width:560px){
+  body{padding:1.5rem 1.1rem 4rem}
+  .item{grid-template-columns:3.6rem 1fr;gap:0 1rem;padding:1.3rem 0}
+  .fit{grid-column:2;text-align:left;margin-top:.6rem}
+  .fit small{display:inline;margin-left:.3rem}
+  .when b{font-size:1.45rem}
+}
 </style>
 </head>
 <body>
 <main>
-  <h1>Opportunity radar</h1>
-  <p class="sub">Internships and conferences in semiconductor devices, ranked by how well they match your work and how hard they are to get.</p>
+  <header>
+    <div>
+      <h1>Opportunity radar</h1>
+      <p class="sub">Semiconductor internships and events, ranked by fit and how hard they are to get.</p>
+    </div>
+    <button id="refresh" type="button" aria-label="Refresh">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
+      <span>Refresh</span>
+    </button>
+  </header>
+  <p id="status" class="status" aria-live="polite"></p>
+  <p id="summary" class="summary"></p>
+
   <div class="bar" role="toolbar" aria-label="Filters">
-    <button data-kind="all" aria-pressed="true">All</button>
-    <button data-kind="internship" aria-pressed="false">Internships</button>
-    <button data-kind="conference" aria-pressed="false">Conferences &amp; workshops</button>
-    <button id="doable" aria-pressed="false">Doable only</button>
+    <button class="tab" data-kind="all" aria-pressed="true">All</button>
+    <button class="tab" data-kind="internship" aria-pressed="false">Internships</button>
+    <button class="tab" data-kind="conference" aria-pressed="false">Events</button>
     <span class="spacer"></span>
-    <label class="sr" for="sort" style="position:absolute;left:-9999px">Sort by</label>
-    <select id="sort"><option value="priority">Best match first</option><option value="deadline">Soonest deadline</option></select>
+    <label for="sort" style="position:absolute;left:-9999px">Sort by</label>
+    <select id="sort"><option value="priority">Best match</option><option value="deadline">Soonest first</option><option value="easy">Easiest first</option></select>
   </div>
-  <p id="status" class="sub" aria-live="polite"></p>
+
   <ol id="list"></ol>
+  <button id="more" class="more" type="button" hidden></button>
+
   <details class="foot"><summary>Source health</summary><div id="health"></div></details>
 </main>
+
+<dialog id="tokdlg">
+  <h2>Turn on live refresh</h2>
+  <p style="color:var(--muted);margin:0">The Refresh button can start a new check on GitHub and show the results as soon as it finishes. That needs a token, stored only in this browser.</p>
+  <ol>
+    <li>GitHub &gt; Settings &gt; Developer settings &gt; Fine-grained tokens &gt; Generate new token.</li>
+    <li>Repository access: only this repo.</li>
+    <li>Permissions: Actions = Read and write.</li>
+    <li>Paste it below.</li>
+  </ol>
+  <input id="tokinput" type="password" placeholder="github_pat_…" autocomplete="off" aria-label="GitHub token">
+  <div class="row">
+    <button id="tokforget" type="button">Forget token</button>
+    <button id="tokcancel" type="button">Cancel</button>
+    <button id="toksave" type="button" style="background:var(--teal);color:#fff;border-color:var(--teal)">Save</button>
+  </div>
+</dialog>
+
 <script>
-const state={kind:"all",doable:false,sort:"priority"};let DATA=null;
+const state={kind:"all",sort:"priority",limit:8};
+let DATA=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const pips=d=>{const n=d<30?1:d<50?2:d<70?3:4;return "●".repeat(n)+"○".repeat(4-n)};
-function days(iso){return Math.round((new Date(iso+"T00:00:00")-new Date(new Date().toDateString()))/864e5)}
-function render(){
-  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&(!state.doable||i.difficulty<70)&&i.verdict!=="Low priority");
-  items.sort(state.sort==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):(a,b)=>b.priority-a.priority);
-  const list=$("#list");
-  if(!items.length){list.innerHTML=`<li class="empty">${DATA.updated?"Nothing matches these filters right now.":"No data yet. The first daily run will fill this in."}</li>`;return}
-  list.innerHTML=items.map(i=>{
-    const d=i.deadline?days(i.deadline):null;
-    const lb=i.date_label||"Due";
-    const dl=d===null?"No date found":d===0?`<span class="soon">${lb} today</span>`:d<0?`${lb==="Starts"?"Started":"Past"} ${i.deadline}`:d<=7?`<span class="soon">${lb} in ${d} days</span>`:`${lb} ${i.deadline} (${d} days)`;
-    const cls=i.verdict==="Apply now"||i.verdict==="Attend"?"apply":i.verdict==="Stretch"?"stretch":"";
-    return `<li class="item"><div class="fit"><b>${i.fit}</b><span>fit</span><div class="meter"><i style="width:${i.fit}%"></i></div></div>
-    <div><a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-    <div class="meta"><span class="tag ${cls}">${esc(i.verdict)}</span><span><span class="pips" aria-hidden="true">${pips(i.difficulty)}</span> ${esc(i.difficulty_label)}</span><span>${dl}</span>${i.where?`<span>${esc(i.where)}</span>`:""}<span>${esc(i.source)}</span></div>${i.note?`<p class="note">${esc(i.note)}</p>`:""}</div></li>`}).join("");
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const today0=()=>new Date(new Date().toDateString());
+const daysTo=iso=>Math.round((new Date(iso+"T00:00:00")-today0())/864e5);
+const GO=["Apply now","Attend"];
+
+/* ---------- list ---------- */
+function whenBlock(i){
+  if(!i.deadline) return `<div class="when"><b>Open</b><small>no date</small></div>`;
+  const d=daysTo(i.deadline), dt=new Date(i.deadline+"T00:00:00");
+  const lb=i.date_label||"Due";
+  const rel=d<0?"started":d===0?"today":d===1?"tomorrow":`in ${d} days`;
+  return `<div class="when ${d<=7&&d>=0?"urgent":""}"><b>${dt.getDate()}</b><small>${MON[dt.getMonth()]} · ${esc(lb.toLowerCase())}</small><span class="rel">${rel}</span></div>`;
 }
-document.querySelectorAll("[data-kind]").forEach(b=>b.onclick=()=>{state.kind=b.dataset.kind;document.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
-$("#doable").onclick=e=>{state.doable=!state.doable;e.target.setAttribute("aria-pressed",state.doable);render()};
-$("#sort").onchange=e=>{state.sort=e.target.value;render()};
-fetch("data/items.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
-  DATA=j;
-  $("#status").textContent=j.updated?`Last checked ${new Date(j.updated).toLocaleString()}. Scores are estimates.`:"";
-  const h=Object.entries(j.sources||{});
+function row(i){
+  const go=GO.includes(i.verdict);
+  const detail=[i.note?`<p>${esc(i.note)}</p>`:"",`<p>Difficulty ${i.difficulty}/100, found via ${esc(i.source)}. Scores are estimates, so check the official page.</p>`].join("");
+  return `<li class="item">${whenBlock(i)}
+    <div><a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <div class="meta"><span class="pill ${go?"go":""}">${esc(i.verdict)}</span><span>${esc(i.difficulty_label)}</span>${i.where?`<span>${esc(i.where)}</span>`:""}</div>
+      <details><summary>Details</summary>${detail}</details></div>
+    <div class="fit"><b>${i.fit}%</b><small>fit</small></div></li>`;
+}
+function visible(){
+  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&i.verdict!=="Low priority");
+  const s=state.sort;
+  items.sort(s==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):s==="easy"?(a,b)=>a.difficulty-b.difficulty||b.fit-a.fit:(a,b)=>b.priority-a.priority);
+  return items;
+}
+function render(){
+  const all=DATA.items.filter(i=>i.verdict!=="Low priority");
+  const act=all.filter(i=>GO.includes(i.verdict)).length;
+  const soon=all.filter(i=>i.deadline&&daysTo(i.deadline)>=0&&daysTo(i.deadline)<=7).length;
+  $("#summary").innerHTML=all.length?`<b>${act}</b> worth acting on, <b>${soon}</b> with a date in the next 7 days.`:"";
+  const items=visible(), shown=items.slice(0,state.limit);
+  $("#list").innerHTML=shown.length?shown.map(row).join(""):`<li class="empty">${DATA.updated?"Nothing matches this filter right now.":"No data yet. Press Refresh, or wait for the first daily run."}</li>`;
+  const more=$("#more"), left=items.length-shown.length;
+  more.hidden=left<=0; more.textContent=`Show ${left} more`;
+  const h=Object.entries(DATA.sources||{});
   $("#health").innerHTML=h.length?h.map(([k,v])=>`<p>${v.ok?"Working":"Failing"}: ${esc(k)}${v.ok?` (${v.seen} items read)`:` (${esc(v.error)})`}</p>`).join(""):"<p>No sources checked yet.</p>";
+}
+function ago(iso){
+  const m=Math.max(0,Math.round((Date.now()-new Date(iso))/6e4));
+  return m<2?"just now":m<60?`${m} min ago`:m<1440?`${Math.round(m/60)} h ago`:`${Math.round(m/1440)} days ago`;
+}
+function setData(j,msg){
+  DATA=j;
+  $("#status").textContent=msg||(j.updated?`Last checked ${ago(j.updated)}.`:"");
   render();
-}).catch(()=>{$("#list").innerHTML=`<li class="err">Couldn’t load data/items.json. If you opened this file directly, serve it from GitHub Pages or run <code>python -m http.server</code> in the docs folder.</li>`});
+}
+document.querySelectorAll("[data-kind]").forEach(b=>b.onclick=()=>{state.kind=b.dataset.kind;state.limit=8;document.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("#sort").onchange=e=>{state.sort=e.target.value;render()};
+$("#more").onclick=()=>{state.limit+=8;render()};
+
+/* ---------- refresh ---------- */
+const m=location.hostname.match(/^([^.]+)\.github\.io$/);
+const OWNER=m&&m[1], REPO=location.pathname.split("/")[1]||"";
+const API=`https://api.github.com/repos/${OWNER}/${REPO}`;
+const tok=()=>{try{return localStorage.getItem("radar_token")||""}catch(e){return ""}};
+const gh=(path,opt={})=>fetch(API+path,{...opt,headers:{Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",Authorization:`Bearer ${tok()}`,...(opt.headers||{})}});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function loadPages(){
+  const r=await fetch("data/items.json?t="+Date.now(),{cache:"no-store"});
+  if(!r.ok) throw new Error("load");
+  return r.json();
+}
+async function runCheck(){
+  const started=Date.now();
+  const d=await gh("/actions/workflows/daily.yml/dispatches",{method:"POST",body:JSON.stringify({ref:"main"})});
+  if(d.status===401||d.status===403||d.status===404) throw new Error("token");
+  if(d.status!==204) throw new Error("dispatch");
+  for(let n=0;n<30;n++){
+    await sleep(10000);
+    $("#status").textContent=`Checking sources… ${Math.round((Date.now()-started)/1000)} s`;
+    const r=await gh("/actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=3");
+    if(!r.ok) continue;
+    const run=(await r.json()).workflow_runs.find(x=>new Date(x.created_at).getTime()>=started-15000);
+    if(run&&run.status==="completed"){
+      if(run.conclusion!=="success") throw new Error("failed");
+      const c=await gh("/contents/docs/data/items.json",{headers:{Accept:"application/vnd.github.raw+json"}});
+      if(!c.ok) throw new Error("fetch");
+      return c.json();
+    }
+  }
+  throw new Error("slow");
+}
+$("#refresh").onclick=async()=>{
+  const b=$("#refresh"); if(b.classList.contains("busy")) return;
+  b.classList.add("busy");
+  try{
+    try{ setData(await loadPages(),"Reloaded.") }catch(e){ $("#status").textContent="Couldn’t load the data file." }
+    if(!OWNER){ $("#status").textContent="Reloaded. (Live checks only work on your GitHub Pages address.)"; return }
+    if(!tok()){
+      $("#status").innerHTML=`Reloaded the latest saved results. <button class="link" id="enable" type="button">Turn on live refresh</button> to start a new check from here.`;
+      $("#enable").onclick=()=>$("#tokdlg").showModal(); return;
+    }
+    $("#status").textContent="Starting a new check…";
+    try{ setData(await runCheck(),"Checked just now.") }
+    catch(e){
+      const t={token:"GitHub rejected the token. Open Refresh again to enter a new one.",failed:"The check ran but failed. Open the Actions tab on GitHub to see why.",slow:"Still running. Reload this page in a minute.",fetch:"The check finished but I couldn’t read the results. Reload in a minute."}[e.message]||"Couldn’t start the check.";
+      $("#status").textContent=t; if(e.message==="token"){try{localStorage.removeItem("radar_token")}catch(_){}}
+    }
+  } finally { b.classList.remove("busy") }
+};
+$("#toksave").onclick=()=>{const v=$("#tokinput").value.trim(); if(v){try{localStorage.setItem("radar_token",v)}catch(e){}} $("#tokinput").value=""; $("#tokdlg").close(); $("#status").textContent="Saved. Press Refresh to start a check."};
+$("#tokforget").onclick=()=>{try{localStorage.removeItem("radar_token")}catch(e){} $("#tokdlg").close(); $("#status").textContent="Token removed."};
+$("#tokcancel").onclick=()=>$("#tokdlg").close();
+
+loadPages().then(j=>setData(j)).catch(()=>{$("#list").innerHTML=`<li class="empty">Couldn’t load data/items.json. If you opened this file directly, use your GitHub Pages address instead.</li>`});
 </script>
 </body>
 </html>
