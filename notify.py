@@ -1,76 +1,152 @@
-"""Send new, high-fit items by email and as a Discord DM. Each channel is optional."""
-import json, os, smtplib, sys
-from datetime import date, timedelta
-from email.message import EmailMessage
+"""Rule-based fit + difficulty scoring. Estimates, not predictions."""
+import re
+from datetime import date, datetime
 from pathlib import Path
-import requests, yaml
+import yaml
+from dateutil import parser as dparse
 
-ROOT = Path(__file__).parent
-DATA = ROOT / "docs" / "data" / "items.json"
-MIN_FIT = yaml.safe_load((ROOT / "profile.yaml").read_text())["alert_min_fit"]
-SITE = os.environ.get("SITE_URL", "")
+PROFILE = yaml.safe_load((Path(__file__).parent / "profile.yaml").read_text())
+
+TOP_ORGS = ["iit", "iisc", "iiser", "iiit", "nus", "mit", "stanford", "eth ", "daad",
+            "micron", "infineon", "intel", "texas instruments", "nxp", "qualcomm",
+            "synopsys", "cadence", "applied materials", "lam research", "kla", "samsung",
+            "tsmc", "analog devices", "amd", "nvidia", "globalfoundries", "renesas"]
+MID_ORGS = ["tata electronics", "ieee", "iesa", "isro", "drdo", "cdac", "c-dac", "sitar", "bel "]
+EASY_WORDS = ["workshop", "webinar", "bootcamp", "training", "beginner", "fresher",
+              "no experience", "1st year", "first year", "free"]
+MONTHS = "Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec"
+DATE_PATTERNS = [
+    rf"\b(\d{{1,2}})(?:st|nd|rd|th)?\s+({MONTHS})[a-z]*\.?,?\s+(\d{{4}})",
+    rf"\b({MONTHS})[a-z]*\.?\s+(\d{{1,2}})(?:st|nd|rd|th)?,?\s+(\d{{4}})",
+    r"\b(\d{4})-(\d{2})-(\d{2})\b",
+]
+DEADLINE_CUES = ["deadline", "apply by", "last date", "submission", "due", "closes", "register by", "abstract"]
 
 
-def line(i):
-    dl = f" | deadline {i['deadline']}" if i["deadline"] else ""
-    return f"[{i['verdict']}] {i['title']}\n  fit {i['fit']}% | {i['difficulty_label']}{dl}\n  {i['url']}"
+def norm(text):
+    """lowercase, treat hyphens as spaces, and flatten subscripts (Ga2O3 / Ga₂O₃, wide-bandgap)."""
+    return text.lower().replace("-", " ").translate(str.maketrans("₂₃", "23"))
 
 
-def build(items):
+def has(text, kw):
+    # short keywords (gan, sic) must match whole words; longer ones also match plurals
+    tail = r"(?![a-z0-9])" if len(kw) <= 4 else ""
+    return re.search(rf"(?<![a-z0-9]){re.escape(kw)}{tail}", text) is not None
+
+
+def passes_gate(text):
+    t = norm(text)
+    return any(k in t for k in PROFILE["gate"])
+
+
+def fit_score(text):
+    t = norm(text)
+    s = sum(w for k, w in PROFILE["fit"].items() if has(t, k))
+    s += sum(w for k, w in PROFILE["off_profile"].items() if has(t, k))
+    return max(0, min(100, s))
+
+
+def find_deadline(text):
+    """Best-effort: prefer a date near a deadline cue, else the earliest future date."""
+    found = []
+    for pat in DATE_PATTERNS:
+        for m in re.finditer(pat, text, flags=re.I):
+            try:
+                d = dparse.parse(m.group(0)).date()
+            except Exception:
+                continue
+            ctx = text[max(0, m.start() - 60):m.start()].lower()
+            found.append((any(c in ctx for c in DEADLINE_CUES), d))
     today = date.today()
-    new = [i for i in items if not i["notified"] and i["fit"] >= MIN_FIT]
-    soon = []
-    if today.weekday() == 0:  # Monday digest
-        soon = [i for i in items if i["deadline"] and today <= date.fromisoformat(i["deadline"]) <= today + timedelta(days=14)]
-    parts = []
-    if new: parts.append("NEW\n" + "\n\n".join(line(i) for i in new))
-    if soon: parts.append("DEADLINES IN THE NEXT 14 DAYS\n" + "\n\n".join(line(i) for i in soon))
-    if parts and SITE: parts.append(f"Dashboard: {SITE}")
-    return new, "\n\n".join(parts)
+    future = [(cue, d) for cue, d in found if d >= today]
+    if not future:
+        return None, bool(found)  # (deadline, had_only_past_dates)
+    cued = [d for cue, d in future if cue]
+    return (min(cued) if cued else min(d for _, d in future)), False
 
 
-def send_email(body):
-    u, p, to = (os.environ.get(k) for k in ("EMAIL_USER", "EMAIL_APP_PASSWORD", "EMAIL_TO"))
-    if not (u and p and to): return False
-    m = EmailMessage()
-    m["Subject"], m["From"], m["To"] = "Opportunity radar: new matches", u, to
-    m.set_content(body)
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(u, p); s.send_message(m)
-    return True
+def where(text):
+    t = norm(text)
+    if any(has(t, p) for p in PROFILE["local_places"]):
+        return "Local"
+    if any(w in t for w in ["virtual", "online", "remote", "webinar"]):
+        return "Online"
+    return ""
 
 
-def send_discord(body):
-    tok, uid = os.environ.get("DISCORD_BOT_TOKEN"), os.environ.get("DISCORD_USER_ID")
-    if not (tok and uid): return False
-    h = {"Authorization": f"Bot {tok}", "Content-Type": "application/json"}
-    ch = requests.post("https://discord.com/api/v10/users/@me/channels", headers=h, json={"recipient_id": uid}, timeout=20)
-    ch.raise_for_status()
-    cid = ch.json()["id"]
-    for k in range(0, len(body), 1900):  # Discord limit is 2000 chars per message
-        requests.post(f"https://discord.com/api/v10/channels/{cid}/messages", headers=h,
-                      json={"content": body[k:k + 1900]}, timeout=20).raise_for_status()
-    return True
+def difficulty_score(text, kind):
+    t = norm(text)
+    s = 40 if kind == "internship" else 30
+    if any(o in t for o in TOP_ORGS): s += 20
+    elif any(o in t for o in MID_ORGS): s += 8
+    if any(w in t for w in ["international", "abroad", "global"]): s += 8
+    if any(w in t for w in ["phd", "ph.d", "publication", "published paper"]): s += 12
+    if any(w in t for w in ["m.tech", "master", "postgraduate"]): s += 10
+    if re.search(r"cgpa\s*(of|>=|above|minimum)?\s*(8|9)", t): s += 10
+    if any(w in t for w in ["prior experience", "experience in", "proficiency"]): s += 6
+    if any(w in t for w in ["stipend", "paid"]) and kind == "internship": s += 5
+    if kind == "conference":
+        if any(w in t for w in ["call for papers", "cfp", "paper submission", "submit your paper"]): s += 20
+        if any(w in t for w in ["registration fee", "fees"]): s += 5
+    if any(has(t, w) for w in EASY_WORDS): s -= 12
+    return max(0, min(100, s))
 
 
-def main():
-    data = json.loads(DATA.read_text())
-    new, body = build(data["items"])
-    if not body:
-        print("nothing to send"); return
-    sent = []
-    for name, fn in (("email", send_email), ("discord", send_discord)):
-        try:
-            if fn(body): sent.append(name)
-        except Exception as ex:
-            print(f"{name} failed: {ex}", file=sys.stderr)
-    print("sent via:", sent or "nothing (no channel configured or all failed)")
-    if sent:
-        ids = {i["id"] for i in new}
-        for i in data["items"]:
-            if i["id"] in ids: i["notified"] = True
-        DATA.write_text(json.dumps(data, indent=1))
+def difficulty_label(d):
+    return "Easy" if d < 30 else "Medium" if d < 50 else "Hard" if d < 70 else "Very hard"
 
 
-if __name__ == "__main__":
-    main()
+def verdict(fit, diff, kind):
+    go = "Apply now" if kind == "internship" else "Attend"
+    if fit >= 60 and diff < 50: return go
+    if fit >= 60: return "Stretch"
+    if fit >= 30 and diff < 50: return "Maybe"
+    if fit >= 40: return "Long shot"
+    return "Low priority"
+
+
+def worth(fit, diff):
+    """How worth the effort is it? Fit counts most, ease counts some. Keep in sync with worthOf() in docs/index.html."""
+    w = round(0.65 * fit + 0.35 * (100 - diff))
+    label = "Strong" if w >= 60 else "Decent" if w >= 48 else "Marginal" if w >= 38 else "Skip"
+    return w, label
+
+
+def priority(fit, diff, deadline):
+    p = fit - 0.4 * diff
+    if deadline:
+        days = (deadline - date.today()).days
+        if days <= 7: p += 12
+        elif days <= 21: p += 6
+    return round(p, 1)
+
+
+def with_overrides(res, kind, fit=None, difficulty=None):
+    """Hand-set fit/difficulty (used for pinned items) and recompute the labels."""
+    if fit is not None: res["fit"] = int(fit)
+    if difficulty is not None:
+        res["difficulty"] = int(difficulty)
+        res["difficulty_label"] = difficulty_label(res["difficulty"])
+    res["verdict"] = verdict(res["fit"], res["difficulty"], kind)
+    dl = date.fromisoformat(res["deadline"]) if res["deadline"] else None
+    res["priority"] = priority(res["fit"], res["difficulty"], dl)
+    res["worth"], res["worth_label"] = worth(res["fit"], res["difficulty"])
+    return res
+
+
+def score(title, text, kind):
+    blob = f"{title}. {text}"
+    fit = fit_score(blob)
+    place = where(blob)
+    if place == "Local" and kind != "internship":
+        fit = min(100, fit + 15)  # nearby events are easier to actually attend
+    diff = difficulty_score(blob, kind)
+    deadline, _ = find_deadline(blob)
+    w, wl = worth(fit, diff)
+    return {
+        "worth": w, "worth_label": wl,
+        "fit": fit, "difficulty": diff, "difficulty_label": difficulty_label(diff),
+        "verdict": verdict(fit, diff, kind), "where": place,
+        "deadline": deadline.isoformat() if deadline else None,
+        "priority": priority(fit, diff, deadline),
+    }
