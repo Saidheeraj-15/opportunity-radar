@@ -1,0 +1,21 @@
+# Where the collector looks. Types:
+#   calendar - semiconductorcalendar.com style listing pages (verified 29 Nov 2026)
+#   rss      - any feed. Google Alerts can give you one (Deliver to = RSS feed).
+#   links    - any web page; keeps links whose surrounding text matches your keywords
+# Lines still containing PASTE_ are skipped. "verified: false" means I could not confirm it from here.
+
+sources:
+  # ---- Conferences, workshops, training (verified) ----
+  - {name: "SemiconductorCalendar: India", type: calendar, kind: conference, url: "https://semiconductorcalendar.com/locations/india/", pages: 3, verified: true}
+  - {name: "SemiconductorCalendar: new additions", type: rss, kind: conference, url: "https://semiconductorcalendar.com/feed.xml", verified: true}
+
+  # ---- Internships: set these up yourself (Google Alerts, one per line) ----
+  - {name: "Google Alert: semiconductor internship India", type: rss, kind: internship, url: "PASTE_ALERT_RSS_URL_1"}
+  - {name: "Google Alert: VLSI / TCAD internship",         type: rss, kind: internship, url: "PASTE_ALERT_RSS_URL_2"}
+  - {name: "Google Alert: research internship device physics India", type: rss, kind: internship, url: "PASTE_ALERT_RSS_URL_3"}
+  - {name: "Google Alert: Ga2O3 / power device workshop",  type: rss, kind: conference, url: "PASTE_ALERT_RSS_URL_4"}
+
+  # ---- Unverified guesses (the collector reports whether each one works) ----
+  - {name: "Internshala: VLSI",          type: links, kind: internship, url: "https://internshala.com/internships/vlsi-internship/", verified: false}
+  - {name: "Internshala: electronics",   type: links, kind: internship, url: "https://internshala.com/internships/electronics-internship", verified: false}
+  - {name: "WikiCFP: semiconductor",     type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=semiconductor&year=f", verified: false}

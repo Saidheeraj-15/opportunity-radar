@@ -1,0 +1,25 @@
+# Hand-checked items (verified 29 Nov 2026). They skip the keyword gate, and fit/difficulty
+# can be set by hand. Add your own here whenever you hear about something the collector misses.
+items:
+  - title: "Science Academies Summer Research Fellowship 2027 (IASc / INSA / NASI)"
+    url: "https://www.ias.ac.in/"
+    kind: internship
+    deadline: 2026-11-30
+    fit: 60
+    difficulty: 48
+    note: "Closes 30 Nov 2026. Reported rules: 65% average from Class X onward and one teacher recommendation. Fit depends on picking a guide who works on devices or materials. Check eligible years on the official site."
+    text: "Two-month research fellowship under an approved scientist guide, open to B.Tech students. Travel and living supported."
+  - title: "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)"
+    url: "https://vlsid.org/"
+    kind: conference
+    deadline: 2027-01-02
+    fit: 40
+    difficulty: 38
+    note: "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org."
+    text: "India's flagship VLSI design and embedded systems conference, run by the VLSI Society of India. Paid registration."
+  - title: "Micron India internships: check the university recruiting page"
+    url: "https://in.micron.com/careers/university-recruiting/internships"
+    kind: internship
+    fit: 55
+    note: "Micron says most internships are posted late Aug to early Sep, with a smaller round from January to early April. Interns work May to August."
+    text: "Micron university recruiting, India. Semiconductor internships, all paid."
