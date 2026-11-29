@@ -11,9 +11,11 @@
 :root{
   --paper:#F5F8F7; --ink:#16303D; --muted:#667C8B; --line:#E0E8E6; --teal:#0B6E69; --gold:#B07C0A;
   --tint:#E6F1EF; --tint2:#F7EFD9; --btn:#FFFFFF;
-  color-scheme: light;
+  color-scheme: light dark;
 }
-
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#101F1E; --ink:#E6F0EE; --muted:#93AAA6; --line:#243B39; --teal:#4FC3BA; --gold:#E3B341; --tint:#1B3533; --tint2:#3A3015; --btn:#172B2A; }
+}
 *{box-sizing:border-box}
 html{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
 body{margin:0;padding:max(2rem,env(safe-area-inset-top)) 1.5rem 5rem}
@@ -24,7 +26,7 @@ h1{font-size:clamp(2.1rem,6vw,3.2rem);font-weight:800;letter-spacing:-.035em;mar
 button,select{font:inherit;color:var(--ink);background:var(--btn);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}
 button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #refresh{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
-
+@media (prefers-color-scheme: dark){#refresh{color:#06201e}}
 #refresh svg{width:1rem;height:1rem}
 #refresh.busy svg{animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -51,6 +53,8 @@ ol{list-style:none;margin:0;padding:0}
 .pill{font-weight:600;font-size:.82rem;padding:.12rem .65rem;border-radius:999px;background:var(--tint2);color:var(--ink)}
 .pill.go{background:var(--tint);color:var(--teal)}
 .pill.go:before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--teal);margin-right:.4rem}
+.pill.low{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.why{margin:.55rem 0 0;color:var(--muted);font-size:.92rem}
 .fit{text-align:right;line-height:1.1}
 .fit b{font-size:1.15rem}
 .fit small{display:block;color:var(--muted);font-size:.78rem}
@@ -135,7 +139,21 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const today0=()=>new Date(new Date().toDateString());
 const daysTo=iso=>Math.round((new Date(iso+"T00:00:00")-today0())/864e5);
-const GO=["Apply now","Attend"];
+/* Keep worthOf() in sync with worth() in scoring.py */
+function worthOf(i){
+  const w=Math.round(.65*i.fit+.35*(100-i.difficulty));
+  return {w,l:w>=60?"Strong":w>=48?"Decent":w>=38?"Marginal":"Skip"};
+}
+function reason(i){
+  const p=[i.fit>=60?"Strong match for your profile":i.fit>=40?"Partial match":"Loose match",
+    {"Easy":"easy to get","Medium":"medium difficulty","Hard":"hard to get","Very hard":"very hard to get"}[i.difficulty_label]||""];
+  if(i.where==="Local") p.push("nearby");
+  if(i.deadline){
+    const d=daysTo(i.deadline), v={"Due":"closes","Starts":"starts","Ends":"ends"}[i.date_label||"Due"]||"closes";
+    if(d>=0&&d<=7) p.push(d===0?`${v} today`:d===1?`${v} tomorrow`:`${v} in ${d} days`);
+  }
+  return p.filter(Boolean).join(", ")+".";
+}
 
 /* ---------- list ---------- */
 function whenBlock(i){
@@ -146,25 +164,27 @@ function whenBlock(i){
   return `<div class="when ${d<=7&&d>=0?"urgent":""}"><b>${dt.getDate()}</b><small>${MON[dt.getMonth()]} · ${esc(lb.toLowerCase())}</small><span class="rel">${rel}</span></div>`;
 }
 function row(i){
-  const go=GO.includes(i.verdict);
-  const detail=[i.note?`<p>${esc(i.note)}</p>`:"",`<p>Difficulty ${i.difficulty}/100, found via ${esc(i.source)}. Scores are estimates, so check the official page.</p>`].join("");
+  const wo=worthOf(i), verb=i.kind==="internship"?"applying":"attending";
+  const cls=wo.l==="Strong"?"go":wo.l==="Decent"?"":"low";
+  const detail=[i.note?`<p>${esc(i.note)}</p>`:"",`<p>Worth score ${wo.w}/100 (fit ${i.fit}, difficulty ${i.difficulty}). Found via ${esc(i.source)}. Scores are estimates, so check the official page.</p>`].join("");
   return `<li class="item">${whenBlock(i)}
     <div><a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-      <div class="meta"><span class="pill ${go?"go":""}">${esc(i.verdict)}</span><span>${esc(i.difficulty_label)}</span>${i.where?`<span>${esc(i.where)}</span>`:""}</div>
+      <div class="meta"><span class="pill ${cls}">Worth ${verb}: ${wo.l}</span></div>
+      <p class="why">${esc(reason(i))}</p>
       <details><summary>Details</summary>${detail}</details></div>
     <div class="fit"><b>${i.fit}%</b><small>fit</small></div></li>`;
 }
 function visible(){
-  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&i.verdict!=="Low priority");
+  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&worthOf(i).l!=="Skip");
   const s=state.sort;
   items.sort(s==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):s==="easy"?(a,b)=>a.difficulty-b.difficulty||b.fit-a.fit:(a,b)=>b.priority-a.priority);
   return items;
 }
 function render(){
-  const all=DATA.items.filter(i=>i.verdict!=="Low priority");
-  const act=all.filter(i=>GO.includes(i.verdict)).length;
+  const all=DATA.items.filter(i=>worthOf(i).l!=="Skip");
+  const act=all.filter(i=>worthOf(i).l==="Strong").length;
   const soon=all.filter(i=>i.deadline&&daysTo(i.deadline)>=0&&daysTo(i.deadline)<=7).length;
-  $("#summary").innerHTML=all.length?`<b>${act}</b> worth acting on, <b>${soon}</b> with a date in the next 7 days.`:"";
+  $("#summary").innerHTML=all.length?`<b>${act}</b> strongly worth your time, <b>${soon}</b> with a date in the next 7 days.`:"";
   const items=visible(), shown=items.slice(0,state.limit);
   $("#list").innerHTML=shown.length?shown.map(row).join(""):`<li class="empty">${DATA.updated?"Nothing matches this filter right now.":"No data yet. Press Refresh, or wait for the first daily run."}</li>`;
   const more=$("#more"), left=items.length-shown.length;
