@@ -105,6 +105,13 @@ def verdict(fit, diff, kind):
     return "Low priority"
 
 
+def worth(fit, diff):
+    """How worth the effort is it? Fit counts most, ease counts some. Keep in sync with worthOf() in docs/index.html."""
+    w = round(0.65 * fit + 0.35 * (100 - diff))
+    label = "Strong" if w >= 60 else "Decent" if w >= 48 else "Marginal" if w >= 38 else "Skip"
+    return w, label
+
+
 def priority(fit, diff, deadline):
     p = fit - 0.4 * diff
     if deadline:
@@ -123,6 +130,7 @@ def with_overrides(res, kind, fit=None, difficulty=None):
     res["verdict"] = verdict(res["fit"], res["difficulty"], kind)
     dl = date.fromisoformat(res["deadline"]) if res["deadline"] else None
     res["priority"] = priority(res["fit"], res["difficulty"], dl)
+    res["worth"], res["worth_label"] = worth(res["fit"], res["difficulty"])
     return res
 
 
@@ -134,7 +142,9 @@ def score(title, text, kind):
         fit = min(100, fit + 15)  # nearby events are easier to actually attend
     diff = difficulty_score(blob, kind)
     deadline, _ = find_deadline(blob)
+    w, wl = worth(fit, diff)
     return {
+        "worth": w, "worth_label": wl,
         "fit": fit, "difficulty": diff, "difficulty_label": difficulty_label(diff),
         "verdict": verdict(fit, diff, kind), "where": place,
         "deadline": deadline.isoformat() if deadline else None,
