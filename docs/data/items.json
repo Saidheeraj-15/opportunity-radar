@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:02+00:00",
+ "updated": "2026-11-29T22:29+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -40,7 +40,9 @@
    "priority": 57.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 67,
+   "worth_label": "Strong"
   },
   {
    "id": "db20a5c8d573",
@@ -59,7 +61,9 @@
    "priority": 52.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 57,
+   "worth_label": "Decent"
   },
   {
    "id": "5fba20564336",
@@ -78,7 +82,9 @@
    "priority": 51.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 65,
+   "worth_label": "Strong"
   },
   {
    "id": "ed2237d4d948",
@@ -116,7 +122,9 @@
    "priority": 42.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 59,
+   "worth_label": "Decent"
   },
   {
    "id": "df73bb59b5c4",
@@ -135,7 +143,9 @@
    "priority": 40.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 56,
+   "worth_label": "Decent"
   },
   {
    "id": "8261ada41a8b",
@@ -154,7 +164,9 @@
    "priority": 40.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 54,
+   "worth_label": "Decent"
   },
   {
    "id": "450b47aa87b7",
@@ -173,7 +185,9 @@
    "priority": 39.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 54,
+   "worth_label": "Decent"
   },
   {
    "id": "ca0d935fd16c",
@@ -192,7 +206,9 @@
    "priority": 37.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 55,
+   "worth_label": "Decent"
   },
   {
    "id": "79948642936b",
@@ -211,7 +227,9 @@
    "priority": 29.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 48,
+   "worth_label": "Decent"
   },
   {
    "id": "452deb73c9ae",
@@ -230,7 +248,9 @@
    "priority": 26.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 44,
+   "worth_label": "Marginal"
   },
   {
    "id": "c2c01286fb4f",
@@ -249,7 +269,9 @@
    "priority": 25.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 41,
+   "worth_label": "Marginal"
   },
   {
    "id": "96345737855d",
@@ -266,6 +288,29 @@
    "where": "",
    "deadline": "2027-01-02",
    "priority": 24.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false,
+   "worth": 48,
+   "worth_label": "Decent"
+  },
+  {
+   "id": "a352d936a241",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Test Vision Symposium 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-03-31-test-vision-symposium-2027-phoenix-arizona-united-states/",
+   "worth": 47,
+   "worth_label": "Marginal",
+   "fit": 35,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-03-31",
+   "priority": 23.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "notified": false
@@ -287,7 +332,9 @@
    "priority": 22.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 40,
+   "worth_label": "Marginal"
   },
   {
    "id": "986617afa6f3",
@@ -306,7 +353,9 @@
    "priority": 22.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 42,
+   "worth_label": "Marginal"
   },
   {
    "id": "56ba41f07574",
@@ -325,7 +374,9 @@
    "priority": 22.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 42,
+   "worth_label": "Marginal"
   },
   {
    "id": "395da2f63fc8",
@@ -344,7 +395,9 @@
    "priority": 21.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 44,
+   "worth_label": "Marginal"
   },
   {
    "id": "9b888a4b7b45",
@@ -382,7 +435,9 @@
    "priority": 18.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 40,
+   "worth_label": "Marginal"
   },
   {
    "id": "b127dc20f66a",
@@ -401,7 +456,9 @@
    "priority": 17.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 42,
+   "worth_label": "Marginal"
   },
   {
    "id": "aed6628c031c",
@@ -420,7 +477,9 @@
    "priority": 14.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 35,
+   "worth_label": "Skip"
   },
   {
    "id": "03f9da7ee930",
@@ -439,7 +498,9 @@
    "priority": 12.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 38,
+   "worth_label": "Marginal"
   },
   {
    "id": "6c0ee90584f4",
@@ -458,7 +519,9 @@
    "priority": 12.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 38,
+   "worth_label": "Marginal"
   },
   {
    "id": "f4966576eb6b",
@@ -475,6 +538,29 @@
    "where": "",
    "deadline": null,
    "priority": 12.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false,
+   "worth": 38,
+   "worth_label": "Marginal"
+  },
+  {
+   "id": "6c8cc777d1e9",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE Wireless Power Technology Conference and Expo (WPTCE 2027)",
+   "url": "https://semiconductorcalendar.com/events/2027-07-02-ieee-wireless-power-technology-conference-and-expo-wptce-2027-chongqing-china/",
+   "worth": 38,
+   "worth_label": "Marginal",
+   "fit": 25,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-07-02",
+   "priority": 9.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
    "notified": false
@@ -496,7 +582,9 @@
    "priority": 9.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 33,
+   "worth_label": "Skip"
   },
   {
    "id": "f311f107967c",
@@ -515,7 +603,9 @@
    "priority": 8.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 35,
+   "worth_label": "Skip"
   },
   {
    "id": "75fd0cad021a",
@@ -572,7 +662,9 @@
    "priority": 6.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 28,
+   "worth_label": "Skip"
   },
   {
    "id": "387cdcc819b0",
@@ -610,7 +702,9 @@
    "priority": 5.6,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 34,
+   "worth_label": "Skip"
   },
   {
    "id": "db681af7c708",
@@ -629,7 +723,9 @@
    "priority": 3.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 34,
+   "worth_label": "Skip"
   },
   {
    "id": "9fc08edb4b9e",
@@ -645,6 +741,48 @@
    "verdict": "Low priority",
    "where": "",
    "deadline": "2027-04-06",
+   "priority": 2.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "9cf4916bdade",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IMAPS Florida Chapter Workshop: Advanced Semiconductor & Electronic Packaging for Harsh Environments 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-03-30-imaps-florida-chapter-workshop-advanced-semiconductor-and-electronic-packaging-for-harsh-environments-2027-palmetto-florida-united-states/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-03-30",
+   "priority": 2.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "981b4cf598a1",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Tyndall Hands-on Training: Micro-Nano Fabrication 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-25-tyndall-hands-on-training-micro-nano-fabrication-2027-cork-ireland/",
+   "worth": 33,
+   "worth_label": "Skip",
+   "fit": 18,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-25",
    "priority": 2.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
@@ -667,7 +805,9 @@
    "priority": -0.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "fcd1f5390ab4",
@@ -686,7 +826,9 @@
    "priority": -1.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 33,
+   "worth_label": "Skip"
   },
   {
    "id": "97df96cf3615",
@@ -762,7 +904,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "b3c3012f5ced",
@@ -781,7 +925,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "8742539babac",
@@ -800,7 +946,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "d589f4012715",
@@ -819,7 +967,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "fd70509dae3e",
@@ -838,7 +988,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "20ebb571ddc8",
@@ -857,7 +1009,9 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
   },
   {
    "id": "e058b7c77c3f",
@@ -873,6 +1027,113 @@
    "verdict": "Low priority",
    "where": "",
    "deadline": null,
+   "priority": -2.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false,
+   "worth": 30,
+   "worth_label": "Skip"
+  },
+  {
+   "id": "93a424086249",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "FIRST by FMD 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-09-22-first-by-fmd-2027-berlin-germany/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-09-22",
+   "priority": -2.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "f5d680ff000b",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "AndTech Advanced Semiconductor Packaging Seminar: Chiplets, CPO and TSV Plating 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-01-andtech-advanced-semiconductor-packaging-seminar-chiplets-cpo-and-tsv-plating-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-02-01",
+   "priority": -2.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "c9e042782348",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Semiconductor Back-End Packaging and Quality Evaluation Seminar 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-28-semiconductor-back-end-packaging-and-quality-evaluation-seminar-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-28",
+   "priority": -2.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "10853de14a01",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "SeminarHub Semiconductor Industry Outlook and Advanced Packaging Strategy 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-27-seminarhub-semiconductor-industry-outlook-and-advanced-packaging-strategy-2027-seoul-south-korea/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-27",
+   "priority": -2.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "91fd887cbcd5",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "AndTech Semiconductor CMP Seminar: Planarization and Defect Control 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-22-andtech-semiconductor-cmp-seminar-planarization-and-defect-control-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-22",
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
@@ -933,6 +1194,29 @@
    "priority": -5.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
+   "notified": false,
+   "worth": 28,
+   "worth_label": "Skip"
+  },
+  {
+   "id": "06c299c79f5d",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "SEMI Webinar: Beyond Commitments: Closing the Semiconductor Manufacturing Emissions Gap",
+   "url": "https://semiconductorcalendar.com/events/2027-01-20-semi-webinar-beyond-commitments-closing-the-semiconductor-manufacturing-emissions-gap-online/",
+   "worth": 28,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-20",
+   "priority": -5.2,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
    "notified": false
   },
   {
@@ -952,7 +1236,9 @@
    "priority": -7.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 29,
+   "worth_label": "Skip"
   },
   {
    "id": "5e91cc5fc772",
@@ -1012,6 +1298,48 @@
    "notified": false
   },
   {
+   "id": "5f9ef5fb155d",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Nordic Chip Summit 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-10-26-nordic-chip-summit-2027-espoo-finland/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-10-26",
+   "priority": -10.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "9309be7ed3ed",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Swiss Semiconductor Summit 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-04-01-swiss-semiconductor-summit-2027-bad-ragaz-switzerland/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-04-01",
+   "priority": -10.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
    "id": "114ec563adf8",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1028,7 +1356,9 @@
    "priority": -14.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 18,
+   "worth_label": "Skip"
   },
   {
    "id": "373cb4fda38e",
@@ -1047,7 +1377,9 @@
    "priority": -15.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "worth": 22,
+   "worth_label": "Skip"
   }
  ]
 }
