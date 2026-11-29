@@ -11,10 +11,7 @@
 :root{
   --paper:#F5F8F7; --ink:#16303D; --muted:#667C8B; --line:#E0E8E6; --teal:#0B6E69; --gold:#B07C0A;
   --tint:#E6F1EF; --tint2:#F7EFD9; --btn:#FFFFFF;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark){
-  :root{ --paper:#101F1E; --ink:#E6F0EE; --muted:#93AAA6; --line:#243B39; --teal:#4FC3BA; --gold:#E3B341; --tint:#1B3533; --tint2:#3A3015; --btn:#172B2A; }
+  color-scheme: light;
 }
 *{box-sizing:border-box}
 html{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5}
@@ -26,7 +23,6 @@ h1{font-size:clamp(2.1rem,6vw,3.2rem);font-weight:800;letter-spacing:-.035em;mar
 button,select{font:inherit;color:var(--ink);background:var(--btn);border:1px solid var(--line);border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}
 button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 #refresh{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
-@media (prefers-color-scheme: dark){#refresh{color:#06201e}}
 #refresh svg{width:1rem;height:1rem}
 #refresh.busy svg{animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
