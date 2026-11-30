@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T12:08+00:00",
+ "updated": "2026-11-30T17:23+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 44
+   "seen": 45
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -23,6 +23,27 @@
   }
  },
  "items": [
+  {
+   "id": "8e4e22536858",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Reliable Power Electronics in the Wide-Bandgap Era",
+   "url": "https://semiconductorcalendar.com/events/2026-12-07-reliable-power-electronics-in-the-wide-bandgap-era-hong-kong/",
+   "worth": 64,
+   "worth_label": "Strong",
+   "fit": 60,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Attend",
+   "where": "",
+   "deadline": "2026-12-07",
+   "priority": 60.0,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "notified": false
+  },
   {
    "id": "aed0b4a70ddb",
    "kind": "conference",
@@ -64,6 +85,27 @@
    "notified": false,
    "worth": 57,
    "worth_label": "Decent"
+  },
+  {
+   "id": "87696166dae5",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "YPEC Power Semiconductor Switching Characteristics Measurement Workshop 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-03-19-ypec-power-semiconductor-switching-characteristics-measurement-workshop-2027-yokohama-japan/",
+   "worth": 68,
+   "worth_label": "Strong",
+   "fit": 60,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Attend",
+   "where": "",
+   "deadline": "2027-03-19",
+   "priority": 52.8,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "notified": false
   },
   {
    "id": "5fba20564336",
@@ -293,6 +335,27 @@
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
+  },
+  {
+   "id": "1c1db172d7d7",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "AI Data Center: Leading With Power",
+   "url": "https://semiconductorcalendar.com/events/2026-12-08-ai-data-center-leading-with-power-online/",
+   "worth": 45,
+   "worth_label": "Marginal",
+   "fit": 25,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2026-12-08",
+   "priority": 23.8,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "notified": false
   },
   {
    "id": "a352d936a241",
@@ -789,6 +852,27 @@
    "notified": false
   },
   {
+   "id": "697abaf569a1",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "FY2026 Mirror Lab Workshop on Organic (bio)electronics",
+   "url": "https://semiconductorcalendar.com/events/2027-01-07-fy2026-mirror-lab-workshop-on-organic-bio-electronics-onna-japan/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-07",
+   "priority": 2.8,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "notified": false
+  },
+  {
    "id": "7599c080e27c",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1136,6 +1220,27 @@
    "deadline": "2027-01-22",
    "priority": -2.0,
    "first_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
+   "notified": false
+  },
+  {
+   "id": "8da222be27c6",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Semiconductor and Integrated OptoElectronics Conference (SIOE 2027)",
+   "url": "https://semiconductorcalendar.com/events/2027-03-23-semiconductor-and-integrated-optoelectronics-conference-sioe-2027-cardiff-united-kingdom/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-03-23",
+   "priority": -2.0,
+   "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "notified": false
   },
