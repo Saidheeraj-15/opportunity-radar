@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:23+00:00",
+ "updated": "2026-12-01T19:49+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 21
+   "seen": 20
   }
  },
  "items": [
@@ -60,31 +60,10 @@
    "deadline": "2026-12-14",
    "priority": 57.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
-  },
-  {
-   "id": "db20a5c8d573",
-   "kind": "internship",
-   "source": "Pinned (hand-checked)",
-   "date_label": "Due",
-   "note": "Closes 30 Nov 2026. Reported rules: 65% average from Class X onward and one teacher recommendation. Fit depends on picking a guide who works on devices or materials. Check eligible years on the official site.",
-   "title": "Science Academies Summer Research Fellowship 2027 (IASc / INSA / NASI)",
-   "url": "https://www.ias.ac.in/",
-   "fit": 60,
-   "difficulty": 48,
-   "difficulty_label": "Medium",
-   "verdict": "Apply now",
-   "where": "",
-   "deadline": "2026-11-30",
-   "priority": 52.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
-   "notified": false,
-   "worth": 57,
-   "worth_label": "Decent"
   },
   {
    "id": "87696166dae5",
@@ -104,7 +83,7 @@
    "deadline": "2027-03-19",
    "priority": 52.8,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false
   },
   {
@@ -123,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -163,7 +142,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -184,7 +163,7 @@
    "deadline": "2026-12-14",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
@@ -205,7 +184,7 @@
    "deadline": "2026-12-19",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -226,10 +205,31 @@
    "deadline": "2026-12-10",
    "priority": 39.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
+  },
+  {
+   "id": "d019b6c3d562",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEICE SDM Advanced Device and Process Technologies Meeting (IEDM Special) 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-01-ieice-sdm-advanced-device-and-process-technologies-meeting-iedm-special-2027-tokyo-japan/",
+   "worth": 57,
+   "worth_label": "Decent",
+   "fit": 50,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-02-01",
+   "priority": 38.0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "notified": false
   },
   {
    "id": "ca0d935fd16c",
@@ -247,7 +247,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -268,10 +268,31 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
+  },
+  {
+   "id": "e06d5dc3c6db",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Wide Bandgap Workshop 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-23-wide-bandgap-workshop-2027-dresden-germany/",
+   "worth": 51,
+   "worth_label": "Decent",
+   "fit": 35,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-02-23",
+   "priority": 27.8,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "notified": false
   },
   {
    "id": "452deb73c9ae",
@@ -289,7 +310,7 @@
    "deadline": "2026-12-19",
    "priority": 26.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -310,7 +331,7 @@
    "deadline": "2026-12-06",
    "priority": 25.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 41,
    "worth_label": "Marginal"
@@ -331,7 +352,7 @@
    "deadline": "2027-01-02",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -379,6 +400,27 @@
    "notified": false
   },
   {
+   "id": "5adacf2f1f6c",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Japan Techno Center Thermal Management for Electronics and Power Semiconductor Packaging 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-22-japan-techno-center-thermal-management-for-electronics-and-power-semiconductor-packaging-2027-online/",
+   "worth": 47,
+   "worth_label": "Marginal",
+   "fit": 35,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "Online",
+   "deadline": "2027-01-22",
+   "priority": 23.0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "notified": false
+  },
+  {
    "id": "b70f852dc120",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -394,7 +436,7 @@
    "deadline": "2026-12-01",
    "priority": 22.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -415,7 +457,7 @@
    "deadline": "2026-12-13",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -436,7 +478,7 @@
    "deadline": "2026-12-16",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -457,7 +499,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -497,7 +539,7 @@
    "deadline": "2026-12-13",
    "priority": 18.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -518,7 +560,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -539,7 +581,7 @@
    "deadline": "2026-12-01",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -560,7 +602,7 @@
    "deadline": "2026-12-07",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -581,7 +623,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -602,7 +644,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -623,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -665,7 +707,7 @@
    "deadline": "2026-12-18",
    "priority": 9.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -724,7 +766,7 @@
    "deadline": "2026-12-04",
    "priority": 6.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -764,10 +806,31 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
+  },
+  {
+   "id": "fc0e1b3fc661",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Challenges and Opportunities for Development of Ultra-Low Power Scaled Quantum Computing Systems",
+   "url": "https://semiconductorcalendar.com/events/2026-12-02-challenges-and-opportunities-for-development-of-ultra-low-power-scaled-quantum-computing-systems-online/",
+   "worth": 29,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2026-12-02",
+   "priority": 4.8,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "notified": false
   },
   {
    "id": "db681af7c708",
@@ -785,7 +848,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -869,7 +932,28 @@
    "deadline": "2027-01-07",
    "priority": 2.8,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "notified": false
+  },
+  {
+   "id": "63c8da7a060c",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Plasma Process Simulation Tools for Industrial Coating and Etching Systems 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-27-plasma-process-simulation-tools-for-industrial-coating-and-etching-systems-2027-braunschweig-germany/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-27",
+   "priority": 2.8,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
    "notified": false
   },
   {
@@ -888,7 +972,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -909,7 +993,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -987,7 +1071,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1008,7 +1092,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1029,7 +1113,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1050,7 +1134,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1071,7 +1155,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1092,7 +1176,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1113,7 +1197,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1241,26 +1325,28 @@
    "deadline": "2027-03-23",
    "priority": -2.0,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false
   },
   {
-   "id": "e327926fda63",
+   "id": "832a463c377f",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
    "date_label": "Starts",
    "note": "",
-   "title": "Making Microwaves Green: From Life Cycle Assessments to Chipless Sensing Solutions",
-   "url": "https://semiconductorcalendar.com/events/2026-11-30-making-microwaves-green-from-life-cycle-assessments-to-chipless-sensing-solutions-istanbul-t-rkiye/",
-   "fit": 0,
-   "difficulty": 38,
+   "title": "AndTech Glass-Core Substrates for Advanced Semiconductor Packaging 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-12-andtech-glass-core-substrates-for-advanced-semiconductor-packaging-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
    "difficulty_label": "Medium",
    "verdict": "Low priority",
-   "where": "",
-   "deadline": "2026-11-30",
-   "priority": -3.2,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "where": "Online",
+   "deadline": "2027-01-12",
+   "priority": -2.0,
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
    "notified": false
   },
   {
@@ -1298,7 +1384,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -1340,7 +1426,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1460,7 +1546,7 @@
    "deadline": "2026-12-16",
    "priority": -14.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -1481,7 +1567,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
