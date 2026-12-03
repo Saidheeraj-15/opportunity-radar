@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T17:45+00:00",
+ "updated": "2026-12-03T00:58+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 44
+   "seen": 45
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -60,7 +60,7 @@
    "deadline": "2026-12-14",
    "priority": 57.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
@@ -102,10 +102,31 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
+  },
+  {
+   "id": "450b47aa87b7",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "PCIM Asia New Delhi Conference 2026",
+   "url": "https://www.pcim.in/",
+   "fit": 45,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2026-12-10",
+   "priority": 45.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-03",
+   "notified": false,
+   "worth": 54,
+   "worth_label": "Decent"
   },
   {
    "id": "ed2237d4d948",
@@ -142,7 +163,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -163,7 +184,7 @@
    "deadline": "2026-12-14",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
@@ -184,28 +205,7 @@
    "deadline": "2026-12-19",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
-   "notified": false,
-   "worth": 54,
-   "worth_label": "Decent"
-  },
-  {
-   "id": "450b47aa87b7",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "PCIM Asia New Delhi Conference 2026",
-   "url": "https://www.pcim.in/",
-   "fit": 45,
-   "difficulty": 30,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-10",
-   "priority": 39.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -247,7 +247,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -268,7 +268,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -310,7 +310,7 @@
    "deadline": "2026-12-19",
    "priority": 26.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -331,7 +331,7 @@
    "deadline": "2026-12-06",
    "priority": 25.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 41,
    "worth_label": "Marginal"
@@ -352,7 +352,7 @@
    "deadline": "2027-01-02",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -436,7 +436,7 @@
    "deadline": "2026-12-13",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -457,7 +457,7 @@
    "deadline": "2026-12-16",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -478,7 +478,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -518,7 +518,7 @@
    "deadline": "2026-12-13",
    "priority": 18.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -539,7 +539,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -581,7 +581,7 @@
    "deadline": "2026-12-04",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -602,7 +602,7 @@
    "deadline": "2026-12-07",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -623,7 +623,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -644,7 +644,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -665,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -707,7 +707,7 @@
    "deadline": "2026-12-18",
    "priority": 9.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -766,7 +766,7 @@
    "deadline": "2026-12-04",
    "priority": 6.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -806,73 +806,10 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
-  },
-  {
-   "id": "fc0e1b3fc661",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "Challenges and Opportunities for Development of Ultra-Low Power Scaled Quantum Computing Systems",
-   "url": "https://semiconductorcalendar.com/events/2026-12-02-challenges-and-opportunities-for-development-of-ultra-low-power-scaled-quantum-computing-systems-online/",
-   "worth": 29,
-   "worth_label": "Skip",
-   "fit": 0,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-02",
-   "priority": 4.8,
-   "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "notified": false
-  },
-  {
-   "id": "712cee7fc36f",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "STMicroelectronics Webinar: From MEMS to Motion (Americas session)",
-   "url": "https://semiconductorcalendar.com/events/2026-12-02-stmicroelectronics-webinar-from-mems-to-motion-americas-session-online/",
-   "worth": 29,
-   "worth_label": "Skip",
-   "fit": 0,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-02",
-   "priority": 4.8,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "notified": false
-  },
-  {
-   "id": "675e7cd7e224",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "STMicroelectronics Webinar: From MEMS to Motion (EMEA and Asia session)",
-   "url": "https://semiconductorcalendar.com/events/2026-12-02-stmicroelectronics-webinar-from-mems-to-motion-emea-and-asia-session-online/",
-   "worth": 29,
-   "worth_label": "Skip",
-   "fit": 0,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-02",
-   "priority": 4.8,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "notified": false
   },
   {
    "id": "c54529324dba",
@@ -911,7 +848,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1056,7 +993,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1077,10 +1014,31 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
+  },
+  {
+   "id": "567a410fec13",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE EDS Mini-Colloquium on Micro/Nanoelectronics Devices, Circuits and Systems 2027",
+   "url": "https://events.vtools.ieee.org/m/599279",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 14,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-29",
+   "priority": -1.2,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified": false
   },
   {
    "id": "97df96cf3615",
@@ -1155,7 +1113,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1176,7 +1134,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1197,7 +1155,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1218,7 +1176,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1239,7 +1197,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1260,7 +1218,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1281,7 +1239,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1474,6 +1432,27 @@
    "notified": false
   },
   {
+   "id": "d33fbd03be49",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "EuMIC 2027 (European Microwave Integrated Circuits Conference)",
+   "url": "https://semiconductorcalendar.com/events/2027-10-04-eumic-2027-european-microwave-integrated-circuits-conference-milan-italy/",
+   "worth": 30,
+   "worth_label": "Skip",
+   "fit": 8,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-10-04",
+   "priority": -4.0,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified": false
+  },
+  {
    "id": "75c760f6dec7",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1489,7 +1468,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -1531,7 +1510,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1672,7 +1651,7 @@
    "deadline": "2026-12-16",
    "priority": -14.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -1693,7 +1672,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
