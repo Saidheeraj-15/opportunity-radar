@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T10:46+00:00",
+ "updated": "2026-12-07T11:58+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 46
+   "seen": 45
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -15,14 +15,56 @@
   },
   "Internshala: electronics": {
    "ok": true,
-   "seen": 338
+   "seen": 339
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 20
+   "seen": 21
   }
  },
  "items": [
+  {
+   "id": "e6cfd550b150",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "PCIM Seminars 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-06-07-pcim-seminars-2026-nuremberg-germany/",
+   "worth": 80,
+   "worth_label": "Strong",
+   "fit": 85,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Attend",
+   "where": "",
+   "deadline": null,
+   "priority": 73.0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "aed0b4a70ddb",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "NIT Tiruchirappalli Semiconductor Device Characterization and Parameter Extraction Workshop 2026",
+   "url": "https://www.nitt.edu/home/CESDCT_SDCPE_DEC_2026.pdf",
+   "fit": 59,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2026-12-14",
+   "priority": 63.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-07",
+   "notified": false,
+   "worth": 67,
+   "worth_label": "Strong"
+  },
   {
    "id": "8e4e22536858",
    "kind": "conference",
@@ -43,27 +85,6 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "notified": false
-  },
-  {
-   "id": "aed0b4a70ddb",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "NIT Tiruchirappalli Semiconductor Device Characterization and Parameter Extraction Workshop 2026",
-   "url": "https://www.nitt.edu/home/CESDCT_SDCPE_DEC_2026.pdf",
-   "fit": 59,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-14",
-   "priority": 57.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
-   "notified": false,
-   "worth": 67,
-   "worth_label": "Strong"
   },
   {
    "id": "87696166dae5",
@@ -102,10 +123,31 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
+  },
+  {
+   "id": "df73bb59b5c4",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "QuantaRise Hands-on Lithography Training",
+   "url": "https://qmdhub.co.in/quantarise-hands-on-training-december-2026/",
+   "fit": 42,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2026-12-14",
+   "priority": 46.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-07",
+   "notified": false,
+   "worth": 56,
+   "worth_label": "Decent"
   },
   {
    "id": "450b47aa87b7",
@@ -123,7 +165,7 @@
    "deadline": "2026-12-10",
    "priority": 45.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -163,30 +205,9 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 59,
-   "worth_label": "Decent"
-  },
-  {
-   "id": "df73bb59b5c4",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "QuantaRise Hands-on Lithography Training",
-   "url": "https://qmdhub.co.in/quantarise-hands-on-training-december-2026/",
-   "fit": 42,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-14",
-   "priority": 40.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
-   "notified": false,
-   "worth": 56,
    "worth_label": "Decent"
   },
   {
@@ -205,7 +226,7 @@
    "deadline": "2026-12-19",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -247,7 +268,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -268,7 +289,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -289,7 +310,7 @@
    "deadline": "2026-12-13",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -316,6 +337,27 @@
    "notified": false
   },
   {
+   "id": "82b2783fb18a",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Is Silicon Really Done? Rethinking the Power Device Roadmap for High-Efficiency Power Conversion",
+   "url": "https://semiconductorcalendar.com/events/2026-05-28-is-silicon-really-done-rethinking-the-power-device-roadmap-for-high-efficiency-power-conversion-online/",
+   "worth": 51,
+   "worth_label": "Decent",
+   "fit": 35,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "Online",
+   "deadline": null,
+   "priority": 27.8,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
    "id": "452deb73c9ae",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -331,7 +373,7 @@
    "deadline": "2026-12-19",
    "priority": 26.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -340,7 +382,7 @@
    "id": "c2c01286fb4f",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
+   "date_label": "Ends",
    "note": "",
    "title": "IEEE-IDSPS 2026 (Design, Semiconductors, Packaging & Systems)",
    "url": "https://www.ieee-idsps.in/",
@@ -349,10 +391,10 @@
    "difficulty_label": "Medium",
    "verdict": "Low priority",
    "where": "Local",
-   "deadline": "2026-12-06",
+   "deadline": "2026-12-09",
    "priority": 25.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 41,
    "worth_label": "Marginal"
@@ -373,7 +415,7 @@
    "deadline": "2027-01-02",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -394,7 +436,7 @@
    "deadline": "2026-12-13",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -478,7 +520,7 @@
    "deadline": "2026-12-16",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -499,7 +541,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -524,27 +566,6 @@
    "notified": false
   },
   {
-   "id": "b1c1a0cb188b",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "Value-Added Course on Scripting Languages for Electronic Design Automation",
-   "url": "https://events.vtools.ieee.org/m/598276",
-   "worth": 38,
-   "worth_label": "Marginal",
-   "fit": 14,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": "2026-12-06",
-   "priority": 18.8,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
-   "notified": false
-  },
-  {
    "id": "b127dc20f66a",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -560,10 +581,31 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
+  },
+  {
+   "id": "d5d9de69eddd",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Advanced Compound Semiconductor for Electronics and Photonics at Ohio State MMC 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-05-07-advanced-compound-semiconductor-for-electronics-and-photonics-at-ohio-state-mmc-2026-columbus-ohio-united-states/",
+   "worth": 43,
+   "worth_label": "Marginal",
+   "fit": 29,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": 17.0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
   },
   {
    "id": "08c487d9667e",
@@ -602,7 +644,7 @@
    "deadline": "2026-12-07",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -623,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -644,7 +686,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -665,7 +707,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -688,7 +730,7 @@
    "deadline": "2026-12-12",
    "priority": 11.6,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false
   },
   {
@@ -728,7 +770,7 @@
    "deadline": "2026-12-18",
    "priority": 9.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -772,25 +814,25 @@
    "notified": false
   },
   {
-   "id": "0823c3e3103b",
+   "id": "b1c1a0cb188b",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
    "date_label": "Ends",
    "note": "",
-   "title": "Advanced Semiconductor Packaging Yield & Reliability Workshop 2026",
-   "url": "https://online.iitkgp.ac.in/semiconductor-packaging-reliability-workshop",
-   "fit": 10,
-   "difficulty": 38,
-   "difficulty_label": "Medium",
+   "title": "Value-Added Course on Scripting Languages for Electronic Design Automation",
+   "url": "https://events.vtools.ieee.org/m/598276",
+   "worth": 38,
+   "worth_label": "Marginal",
+   "fit": 14,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
    "verdict": "Low priority",
    "where": "",
-   "deadline": "2026-12-06",
+   "deadline": "2027-01-31",
    "priority": 6.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
-   "notified": false,
-   "worth": 28,
-   "worth_label": "Skip"
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "notified": false
   },
   {
    "id": "387cdcc819b0",
@@ -827,7 +869,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -869,7 +911,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1014,7 +1056,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1035,7 +1077,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1058,7 +1100,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false
   },
   {
@@ -1134,7 +1176,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1155,7 +1197,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1176,7 +1218,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1197,7 +1239,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1218,7 +1260,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1239,7 +1281,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1260,7 +1302,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1476,6 +1518,48 @@
    "notified": false
   },
   {
+   "id": "17ee601e0cc8",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Financing the Semiconductor Opportunity at Science Forum South Africa 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-12-02-financing-the-semiconductor-opportunity-at-science-forum-south-africa-2026-pretoria-south-africa/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": -2.0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "aadb2ec6830c",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "A Major Gathering for T\u00fcrkiye\u2019s Semiconductor Ecosystem 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-11-25-a-major-gathering-for-t-rkiye-s-semiconductor-ecosystem-2026-istanbul-t-rkiye/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": -2.0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
    "id": "e9ddc83c6d91",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1531,7 +1615,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -1573,7 +1657,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1638,6 +1722,69 @@
    "notified": false
   },
   {
+   "id": "bb6cb3ca4698",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "STM32 Explore: 2.4 GHz Wireless Design Workshop (December 2, 2026)",
+   "url": "https://semiconductorcalendar.com/events/2026-12-02-stm32-explore-2-4-ghz-wireless-design-workshop-december-2-2026-online/",
+   "worth": 29,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": null,
+   "priority": -7.2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "912483e17b9c",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "STM32 Explore: 2.4 GHz Wireless Design Workshop (April 23, 2026)",
+   "url": "https://semiconductorcalendar.com/events/2026-04-23-stm32-explore-2-4-ghz-wireless-design-workshop-april-23-2026-online/",
+   "worth": 29,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": null,
+   "priority": -7.2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "9558989f77f8",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "STM32 Explore: 2.4 GHz Wireless Design Workshop (March 24, 2026)",
+   "url": "https://semiconductorcalendar.com/events/2026-03-24-stm32-explore-2-4-ghz-wireless-design-workshop-march-24-2026-online/",
+   "worth": 29,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": null,
+   "priority": -7.2,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
    "id": "85aec7b43aa9",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1695,7 +1842,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false
   },
   {
@@ -1758,7 +1905,7 @@
    "deadline": "2027-10-21",
    "priority": -10.0,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false
   },
   {
@@ -1798,7 +1945,7 @@
    "deadline": "2026-12-16",
    "priority": -14.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -1819,10 +1966,31 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
+  },
+  {
+   "id": "5ad093da66a2",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Mastering Motor Control Applications: Balancing Efficiency, Space and Cost",
+   "url": "https://semiconductorcalendar.com/events/2026-12-01-mastering-motor-control-applications-balancing-efficiency-space-and-cost-vimercate-italy/",
+   "worth": 21,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 40,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": -16.0,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified": false
   }
  ]
 }
