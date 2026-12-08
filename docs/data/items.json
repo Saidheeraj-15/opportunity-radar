@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T11:58+00:00",
+ "updated": "2026-12-08T13:37+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 45
+   "seen": 46
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 21
+   "seen": 20
   }
  },
  "items": [
@@ -60,31 +60,10 @@
    "deadline": "2026-12-14",
    "priority": 63.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
-  },
-  {
-   "id": "8e4e22536858",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "Reliable Power Electronics in the Wide-Bandgap Era",
-   "url": "https://semiconductorcalendar.com/events/2026-12-07-reliable-power-electronics-in-the-wide-bandgap-era-hong-kong/",
-   "worth": 64,
-   "worth_label": "Strong",
-   "fit": 60,
-   "difficulty": 30,
-   "difficulty_label": "Medium",
-   "verdict": "Attend",
-   "where": "",
-   "deadline": "2026-12-07",
-   "priority": 60.0,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "notified": false
   },
   {
    "id": "87696166dae5",
@@ -123,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -144,7 +123,7 @@
    "deadline": "2026-12-14",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
@@ -165,7 +144,7 @@
    "deadline": "2026-12-10",
    "priority": 45.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -205,7 +184,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -226,7 +205,7 @@
    "deadline": "2026-12-19",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -268,7 +247,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -289,7 +268,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -310,7 +289,7 @@
    "deadline": "2026-12-13",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -373,7 +352,7 @@
    "deadline": "2026-12-19",
    "priority": 26.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -394,7 +373,7 @@
    "deadline": "2026-12-09",
    "priority": 25.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 41,
    "worth_label": "Marginal"
@@ -415,7 +394,7 @@
    "deadline": "2027-01-02",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -436,7 +415,7 @@
    "deadline": "2026-12-13",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -520,7 +499,7 @@
    "deadline": "2026-12-16",
    "priority": 22.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -541,7 +520,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -581,7 +560,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -632,7 +611,7 @@
    "id": "f311f107967c",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
+   "date_label": "Ends",
    "note": "",
    "title": "Winter Edition Hands-on Workshop on Semiconductor Packaging and Testing",
    "url": "https://alumni.sastra.edu/events/event/641532.dz",
@@ -641,10 +620,10 @@
    "difficulty_label": "Easy",
    "verdict": "Low priority",
    "where": "",
-   "deadline": "2026-12-07",
+   "deadline": "2026-12-11",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -665,7 +644,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -686,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -707,7 +686,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -730,7 +709,7 @@
    "deadline": "2026-12-12",
    "priority": 11.6,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false
   },
   {
@@ -770,7 +749,7 @@
    "deadline": "2026-12-18",
    "priority": 9.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -831,7 +810,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false
   },
   {
@@ -869,7 +848,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -911,7 +890,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1041,6 +1020,48 @@
    "notified": false
   },
   {
+   "id": "9071f6415303",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Metrology & Inspection Summit (SEMICON Japan 2026)",
+   "url": "https://semiconductorcalendar.com/events/2026-12-09-metrology-and-inspection-summit-semicon-japan-2026-tokyo-japan/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2026-12-09",
+   "priority": 2.0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified": false
+  },
+  {
+   "id": "8806070d8dac",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Intelligent Silicon: AI-Driven Place-and-Route for Faster Custom Layout at Advanced Nodes",
+   "url": "https://semiconductorcalendar.com/events/2026-12-08-intelligent-silicon-ai-driven-place-and-route-for-faster-custom-layout-at-advanced-nodes-online/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2026-12-08",
+   "priority": 2.0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "id": "7599c080e27c",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1056,7 +1077,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1077,7 +1098,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1100,7 +1121,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false
   },
   {
@@ -1176,7 +1197,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1197,7 +1218,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1218,7 +1239,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1239,7 +1260,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1260,7 +1281,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1281,7 +1302,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1302,7 +1323,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1560,6 +1581,48 @@
    "notified": false
   },
   {
+   "id": "c8c9bb72f99f",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Chip Connect BW: Arbeitsgruppe Chiptainability & IPCEI Spillover",
+   "url": "https://semiconductorcalendar.com/events/2027-03-16-chip-connect-bw-arbeitsgruppe-chiptainability-and-ipcei-spillover-stuttgart-germany/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-03-16",
+   "priority": -2.0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified": false
+  },
+  {
+   "id": "58b04995d5a6",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Semiconductor Packaging Fundamentals and Manufacturing Processes (Science & Technology)",
+   "url": "https://semiconductorcalendar.com/events/2027-01-20-semiconductor-packaging-fundamentals-and-manufacturing-processes-science-and-technology-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-20",
+   "priority": -2.0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "id": "e9ddc83c6d91",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1615,7 +1678,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -1657,7 +1720,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1842,7 +1905,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false
   },
   {
@@ -1909,6 +1972,27 @@
    "notified": false
   },
   {
+   "id": "0f651964d232",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "SemiTest 2027 (Semiconductor Test Summit)",
+   "url": "https://semiconductorcalendar.com/events/2027-02-02-semitest-2027-semiconductor-test-summit-online/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-02-02",
+   "priority": -10.0,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "notified": false
+  },
+  {
    "id": "ee1fcfd2d81d",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1945,7 +2029,7 @@
    "deadline": "2026-12-16",
    "priority": -14.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -1966,7 +2050,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
