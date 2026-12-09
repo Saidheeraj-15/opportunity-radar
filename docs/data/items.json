@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T13:37+00:00",
+ "updated": "2026-12-09T15:21+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 46
+   "seen": 45
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "Internshala: electronics": {
    "ok": true,
-   "seen": 339
+   "seen": 341
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 20
+   "seen": 21
   }
  },
  "items": [
@@ -60,7 +60,7 @@
    "deadline": "2026-12-14",
    "priority": 63.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -123,7 +123,7 @@
    "deadline": "2026-12-14",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
@@ -144,7 +144,7 @@
    "deadline": "2026-12-10",
    "priority": 45.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -184,7 +184,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -205,7 +205,7 @@
    "deadline": "2026-12-19",
    "priority": 40.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -247,7 +247,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -268,7 +268,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -289,7 +289,28 @@
    "deadline": "2026-12-13",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "notified": false,
+   "worth": 42,
+   "worth_label": "Marginal"
+  },
+  {
+   "id": "56ba41f07574",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "PEDES 2026 (IEEE International Conference on Power Electronics Drives and Energy Systems)",
+   "url": "https://www.pedes2026.org/",
+   "fit": 35,
+   "difficulty": 46,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2026-12-16",
+   "priority": 28.6,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -352,7 +373,7 @@
    "deadline": "2026-12-19",
    "priority": 26.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -373,7 +394,7 @@
    "deadline": "2026-12-09",
    "priority": 25.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 41,
    "worth_label": "Marginal"
@@ -394,7 +415,7 @@
    "deadline": "2027-01-02",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -415,31 +436,10 @@
    "deadline": "2026-12-13",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
-  },
-  {
-   "id": "1c1db172d7d7",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "AI Data Center: Leading With Power",
-   "url": "https://semiconductorcalendar.com/events/2026-12-08-ai-data-center-leading-with-power-online/",
-   "worth": 45,
-   "worth_label": "Marginal",
-   "fit": 25,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-08",
-   "priority": 23.8,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "notified": false
   },
   {
    "id": "a352d936a241",
@@ -484,27 +484,6 @@
    "notified": false
   },
   {
-   "id": "56ba41f07574",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "PEDES 2026 (IEEE International Conference on Power Electronics Drives and Energy Systems)",
-   "url": "https://www.pedes2026.org/",
-   "fit": 35,
-   "difficulty": 46,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-16",
-   "priority": 22.6,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
-   "notified": false,
-   "worth": 42,
-   "worth_label": "Marginal"
-  },
-  {
    "id": "395da2f63fc8",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -520,7 +499,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -560,7 +539,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -623,7 +602,7 @@
    "deadline": "2026-12-11",
    "priority": 14.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 35,
    "worth_label": "Skip"
@@ -644,7 +623,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -665,7 +644,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -686,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -709,7 +688,49 @@
    "deadline": "2026-12-12",
    "priority": 11.6,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
+   "id": "ff0b8670a528",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "I-SPARK Semiconductor Equipment Maintenance: Introductory Course B, December 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-12-14-i-spark-semiconductor-equipment-maintenance-introductory-course-b-december-2026-kitakami-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2026-12-14",
+   "priority": 10.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
+   "id": "2ac57745e590",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Horizon Europe Infoday: Chips JU and Critical Space Technologies at Chipnation 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-12-09-horizon-europe-infoday-chips-ju-and-critical-space-technologies-at-chipnation-2026-barcelona-spain/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2026-12-09",
+   "priority": 10.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -749,7 +770,7 @@
    "deadline": "2026-12-18",
    "priority": 9.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -793,6 +814,27 @@
    "notified": false
   },
   {
+   "id": "187766047350",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE Open Silicon TinyTapeout Philippine IC Design Bootcamp 2026 (Cohort 3)",
+   "url": "https://semiconductorcalendar.com/events/2026-09-19-ieee-open-silicon-tinytapeout-philippine-ic-design-bootcamp-2026-cohort-3-muntinlupa-philippines/",
+   "worth": 38,
+   "worth_label": "Marginal",
+   "fit": 18,
+   "difficulty": 26,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": 7.6,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
    "id": "b1c1a0cb188b",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -810,7 +852,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -848,7 +890,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -890,7 +932,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1041,24 +1083,24 @@
    "notified": false
   },
   {
-   "id": "8806070d8dac",
+   "id": "502c5fb0826f",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
    "date_label": "Starts",
    "note": "",
-   "title": "Intelligent Silicon: AI-Driven Place-and-Route for Faster Custom Layout at Advanced Nodes",
-   "url": "https://semiconductorcalendar.com/events/2026-12-08-intelligent-silicon-ai-driven-place-and-route-for-faster-custom-layout-at-advanced-nodes-online/",
-   "worth": 24,
+   "title": "EFX: Expo for Electronics Manufacturing 2028",
+   "url": "https://semiconductorcalendar.com/events/2028-10-24-efx-expo-for-electronics-manufacturing-2028-stuttgart-germany/",
+   "worth": 34,
    "worth_label": "Skip",
-   "fit": 10,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
+   "fit": 14,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
    "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-08",
+   "where": "",
+   "deadline": "2028-10-24",
    "priority": 2.0,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -1077,7 +1119,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1098,7 +1140,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1121,7 +1163,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -1197,7 +1239,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1218,7 +1260,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1239,7 +1281,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1260,7 +1302,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1281,7 +1323,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1302,7 +1344,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1323,7 +1365,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1623,6 +1665,90 @@
    "notified": false
   },
   {
+   "id": "cc6735855150",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "apc|m Europe 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-04-13-apc-m-europe-2027-dublin-ireland/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-04-13",
+   "priority": -2.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
+   "id": "7d5741bdc94b",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "MATEPI Winter School on Epitaxy 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-03-22-matepi-winter-school-on-epitaxy-2027-aussois-france/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-03-22",
+   "priority": -2.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
+   "id": "f9b8eb9af463",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "I-SPARK Semiconductor Equipment Maintenance: Introductory Course B, February 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-15-i-spark-semiconductor-equipment-maintenance-introductory-course-b-february-2027-kitakami-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-02-15",
+   "priority": -2.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
+   "id": "5ae593138a94",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "AndTech Semiconductor Encapsulants and Silica Filler Technology Seminar 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-18-andtech-semiconductor-encapsulants-and-silica-filler-technology-seminar-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-18",
+   "priority": -2.0,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified": false
+  },
+  {
    "id": "e9ddc83c6d91",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1639,6 +1765,27 @@
    "priority": -3.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "a97b5816f8ec",
+   "kind": "conference",
+   "source": "WikiCFP: semiconductor",
+   "date_label": "Starts",
+   "note": "",
+   "title": "TSMT 2027",
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204674&copyownerid=191244",
+   "worth": 30,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 34,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-04-15",
+   "priority": -3.6,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -1678,7 +1825,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -1720,7 +1867,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1888,6 +2035,27 @@
    "notified": false
   },
   {
+   "id": "114ec563adf8",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Asia-Europe Silicon Photonics Course 2026",
+   "url": "https://epixfab.eu/en/events/training/asia-europe-silicon-photonics-course-2026",
+   "fit": 0,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2026-12-16",
+   "priority": -8.0,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-09",
+   "notified": false,
+   "worth": 18,
+   "worth_label": "Skip"
+  },
+  {
    "id": "72b59609b6fc",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1905,7 +2073,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false
   },
   {
@@ -2014,27 +2182,6 @@
    "notified": false
   },
   {
-   "id": "114ec563adf8",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "Asia-Europe Silicon Photonics Course 2026",
-   "url": "https://epixfab.eu/en/events/training/asia-europe-silicon-photonics-course-2026",
-   "fit": 0,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-16",
-   "priority": -14.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
-   "notified": false,
-   "worth": 18,
-   "worth_label": "Skip"
-  },
-  {
    "id": "373cb4fda38e",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -2050,7 +2197,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
