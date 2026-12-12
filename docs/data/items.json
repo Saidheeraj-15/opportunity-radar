@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T18:35+00:00",
+ "updated": "2026-12-12T17:14+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 45
+   "seen": 43
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -11,7 +11,7 @@
   },
   "Internshala: VLSI": {
    "ok": true,
-   "seen": 300
+   "seen": 301
   },
   "Internshala: electronics": {
    "ok": true,
@@ -60,7 +60,7 @@
    "deadline": "2026-12-14",
    "priority": 63.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -123,28 +123,28 @@
    "deadline": "2026-12-14",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
   },
   {
-   "id": "450b47aa87b7",
+   "id": "8261ada41a8b",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
+   "date_label": "Starts",
    "note": "",
-   "title": "PCIM Asia New Delhi Conference 2026",
-   "url": "https://www.pcim.in/",
-   "fit": 45,
-   "difficulty": 30,
+   "title": "CODEC 2026 (International Conference on Computers and Devices for Communication)",
+   "url": "https://codec.irpe.in/",
+   "fit": 50,
+   "difficulty": 38,
    "difficulty_label": "Medium",
    "verdict": "Maybe",
    "where": "",
-   "deadline": "2026-12-11",
-   "priority": 45.0,
+   "deadline": "2026-12-19",
+   "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -184,30 +184,9 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 59,
-   "worth_label": "Decent"
-  },
-  {
-   "id": "8261ada41a8b",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "CODEC 2026 (International Conference on Computers and Devices for Communication)",
-   "url": "https://codec.irpe.in/",
-   "fit": 50,
-   "difficulty": 38,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-19",
-   "priority": 40.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
-   "notified": false,
-   "worth": 54,
    "worth_label": "Decent"
   },
   {
@@ -228,7 +207,7 @@
    "deadline": "2027-05-24",
    "priority": 38.2,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -268,9 +247,51 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 55,
+   "worth_label": "Decent"
+  },
+  {
+   "id": "452deb73c9ae",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE International Conference on Emerging Electronics (ICEE 2026)",
+   "url": "https://ieee-icee.org/",
+   "fit": 39,
+   "difficulty": 46,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2026-12-19",
+   "priority": 32.6,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12",
+   "notified": false,
+   "worth": 44,
+   "worth_label": "Marginal"
+  },
+  {
+   "id": "96345737855d",
+   "kind": "conference",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Starts",
+   "note": "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org.",
+   "title": "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)",
+   "url": "https://vlsid.org/",
+   "fit": 40,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-01-02",
+   "priority": 30.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-12",
+   "notified": false,
+   "worth": 48,
    "worth_label": "Decent"
   },
   {
@@ -289,7 +310,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -310,7 +331,7 @@
    "deadline": "2026-12-13",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -331,7 +352,7 @@
    "deadline": "2026-12-16",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -379,48 +400,6 @@
    "notified": false
   },
   {
-   "id": "452deb73c9ae",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "IEEE International Conference on Emerging Electronics (ICEE 2026)",
-   "url": "https://ieee-icee.org/",
-   "fit": 39,
-   "difficulty": 46,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-19",
-   "priority": 26.6,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
-   "notified": false,
-   "worth": 44,
-   "worth_label": "Marginal"
-  },
-  {
-   "id": "96345737855d",
-   "kind": "conference",
-   "source": "Pinned (hand-checked)",
-   "date_label": "Starts",
-   "note": "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org.",
-   "title": "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)",
-   "url": "https://vlsid.org/",
-   "fit": 40,
-   "difficulty": 38,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2027-01-02",
-   "priority": 24.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
-   "notified": false,
-   "worth": 48,
-   "worth_label": "Decent"
-  },
-  {
    "id": "3a6fcd370cd5",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -436,7 +415,7 @@
    "deadline": "2026-12-13",
    "priority": 24.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 40,
    "worth_label": "Marginal"
@@ -522,7 +501,7 @@
    "deadline": "2027-02-26",
    "priority": 23.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -541,7 +520,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -602,7 +581,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -665,30 +644,9 @@
    "deadline": "2026-12-18",
    "priority": 15.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 33,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "f311f107967c",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
-   "note": "",
-   "title": "Winter Edition Hands-on Workshop on Semiconductor Packaging and Testing",
-   "url": "https://alumni.sastra.edu/events/event/641532.dz",
-   "fit": 10,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": "2026-12-11",
-   "priority": 14.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
-   "notified": false,
-   "worth": 35,
    "worth_label": "Skip"
   },
   {
@@ -707,7 +665,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -728,7 +686,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -749,7 +707,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -793,7 +751,7 @@
    "deadline": "2026-12-12",
    "priority": 11.6,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -877,6 +835,27 @@
    "notified": false
   },
   {
+   "id": "313c80f149d2",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "ICMAT 2027 (International Conference on Materials for Advanced Technologies)",
+   "url": "https://semiconductorcalendar.com/events/2027-07-05-icmat-2027-international-conference-on-materials-for-advanced-technologies-singapore/",
+   "worth": 37,
+   "worth_label": "Skip",
+   "fit": 24,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-07-05",
+   "priority": 8.8,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "notified": false
+  },
+  {
    "id": "187766047350",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -915,7 +894,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -955,7 +934,7 @@
    "deadline": "2027-09-21",
    "priority": 6.8,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -995,7 +974,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1058,7 +1037,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1205,7 +1184,7 @@
    "deadline": "2027-07-07",
    "priority": 2.8,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1227,6 +1206,27 @@
    "priority": 2.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
+   "notified": false
+  },
+  {
+   "id": "f9cbb0a9bdd5",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Semiconductor Market Opportunities in the Gulf Region Webinar 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-21-semiconductor-market-opportunities-in-the-gulf-region-webinar-2027-online/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-21",
+   "priority": 2.8,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1268,7 +1268,7 @@
    "deadline": "2027-02-17",
    "priority": 2.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1289,7 +1289,7 @@
    "deadline": "2026-12-15",
    "priority": 2.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1310,7 +1310,7 @@
    "deadline": "2027-05-16",
    "priority": 0.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1329,7 +1329,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1371,7 +1371,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1394,7 +1394,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -1470,7 +1470,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1491,7 +1491,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1512,7 +1512,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1533,7 +1533,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1554,7 +1554,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1575,7 +1575,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1596,7 +1596,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2018,7 +2018,7 @@
    "deadline": "2027-01-18",
    "priority": -2.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -2039,7 +2039,49 @@
    "deadline": "2027-01-15",
    "priority": -2.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
+   "notified": false
+  },
+  {
+   "id": "8790c7ddda9c",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Kumamoto University Semiconductor Design Fundamentals 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-19-kumamoto-university-semiconductor-design-fundamentals-2027-kumamoto-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-19",
+   "priority": -2.0,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "notified": false
+  },
+  {
+   "id": "ff30bed4314e",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Kumamoto Semiconductor Workforce Co-Creation Symposium 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-14-kumamoto-semiconductor-workforce-co-creation-symposium-2027-kumamoto-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-14",
+   "priority": -2.0,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -2104,27 +2146,6 @@
    "notified": false
   },
   {
-   "id": "a986b8d383f3",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "Advanced Design Innovation Summit (SEMICON Japan 2026)",
-   "url": "https://semiconductorcalendar.com/events/2026-12-09-advanced-design-innovation-summit-semicon-japan-2026-tokyo-japan/",
-   "worth": 20,
-   "worth_label": "Skip",
-   "fit": 4,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": "2026-12-11",
-   "priority": -4.0,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "notified": false
-  },
-  {
    "id": "f6874b81e436",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -2161,7 +2182,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -2205,7 +2226,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -2308,7 +2329,7 @@
    "deadline": "2027-01-04",
    "priority": -7.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -2491,7 +2512,7 @@
    "deadline": "2026-12-16",
    "priority": -8.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -2535,7 +2556,7 @@
    "deadline": "2027-02-19",
    "priority": -8.0,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -2556,7 +2577,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false
   },
   {
@@ -2680,7 +2701,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
