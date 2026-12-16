@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T22:02+00:00",
+ "updated": "2026-12-16T13:41+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 48
+   "seen": 45
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 21
+   "seen": 22
   }
  },
  "items": [
@@ -62,7 +62,7 @@
    "deadline": "2027-06-30",
    "priority": 69.8,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -81,7 +81,7 @@
    "deadline": "2026-12-18",
    "priority": 63.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 67,
    "worth_label": "Strong"
@@ -123,7 +123,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -144,7 +144,7 @@
    "deadline": "2026-12-18",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 56,
    "worth_label": "Decent"
@@ -165,7 +165,7 @@
    "deadline": "2026-12-19",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -205,7 +205,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -228,7 +228,7 @@
    "deadline": "2027-02-07",
    "priority": 41.8,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -289,7 +289,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -310,7 +310,7 @@
    "deadline": "2026-12-19",
    "priority": 32.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -331,7 +331,7 @@
    "deadline": "2027-01-02",
    "priority": 30.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -352,31 +352,10 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
-  },
-  {
-   "id": "986617afa6f3",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
-   "note": "",
-   "title": "IICPE 2026 (10th IEEE India International Conference on Power Electronics)",
-   "url": "https://nituk.ac.in/iicpe2026/",
-   "fit": 35,
-   "difficulty": 46,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-15",
-   "priority": 28.6,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
-   "notified": false,
-   "worth": 42,
-   "worth_label": "Marginal"
   },
   {
    "id": "56ba41f07574",
@@ -394,7 +373,7 @@
    "deadline": "2026-12-16",
    "priority": 28.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -442,27 +421,6 @@
    "notified": false
   },
   {
-   "id": "3a6fcd370cd5",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
-   "note": "",
-   "title": "ICAST 2026 (International Conference on Advanced Semiconductor Technologies)",
-   "url": "https://kanchiuniv.ac.in/icast2026/",
-   "fit": 28,
-   "difficulty": 38,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-15",
-   "priority": 24.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
-   "notified": false,
-   "worth": 40,
-   "worth_label": "Marginal"
-  },
-  {
    "id": "13ef03cc09a8",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -501,7 +459,7 @@
    "deadline": "2027-05-10",
    "priority": 24.0,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -604,7 +562,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -632,7 +590,7 @@
    "id": "efd1365b140a",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
+   "date_label": "Ends",
    "note": "",
    "title": "Hands-on Workshop on Low-Power Analog, Digital and Mixed-Signal VLSI Design (SNIST)",
    "url": "https://events.vtools.ieee.org/m/601704",
@@ -643,10 +601,10 @@
    "difficulty_label": "Medium",
    "verdict": "Low priority",
    "where": "Local",
-   "deadline": "2026-12-15",
+   "deadline": "2026-12-19",
    "priority": 19.8,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -686,7 +644,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -770,7 +728,7 @@
    "deadline": "2026-12-18",
    "priority": 15.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -793,7 +751,7 @@
    "deadline": "2027-09-27",
    "priority": 13.0,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -812,7 +770,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -833,7 +791,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -854,7 +812,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -898,7 +856,7 @@
    "deadline": "2027-08-23",
    "priority": 12.0,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -919,7 +877,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -1085,7 +1043,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -1167,7 +1125,7 @@
    "deadline": "2026-12-17",
    "priority": 6.8,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -1186,7 +1144,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1249,7 +1207,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1459,7 +1417,7 @@
    "deadline": "2027-09-08",
    "priority": 2.8,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -1505,27 +1463,6 @@
    "notified": false
   },
   {
-   "id": "8945ccaaa08b",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "SSK Seminar: TSMC Procurement and Opportunities for Japanese Suppliers",
-   "url": "https://semiconductorcalendar.com/events/2026-12-15-ssk-seminar-tsmc-procurement-and-opportunities-for-japanese-suppliers-online/",
-   "worth": 24,
-   "worth_label": "Skip",
-   "fit": 10,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-15",
-   "priority": 2.0,
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
-   "notified": false
-  },
-  {
    "id": "115a24980666",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1562,7 +1499,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1604,7 +1541,7 @@
    "deadline": "2027-01-11",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1627,7 +1564,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -1646,7 +1583,7 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1724,7 +1661,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1745,7 +1682,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1766,7 +1703,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1787,7 +1724,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1808,7 +1745,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1829,7 +1766,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1850,7 +1787,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2377,7 +2314,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2440,7 +2377,7 @@
    "deadline": "2027-03-17",
    "priority": -2.0,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2545,7 +2482,7 @@
    "deadline": "2027-05-31",
    "priority": -2.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2646,7 +2583,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -2690,7 +2627,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2795,7 +2732,7 @@
    "deadline": "2027-06-29",
    "priority": -5.2,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2816,7 +2753,7 @@
    "deadline": "2026-12-18",
    "priority": -6.2,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -2997,7 +2934,7 @@
    "deadline": "2026-12-16",
    "priority": -8.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 18,
    "worth_label": "Skip"
@@ -3083,7 +3020,7 @@
    "deadline": "2026-12-16",
    "priority": -8.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -3104,7 +3041,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -3209,7 +3146,7 @@
    "deadline": "2027-01-26",
    "priority": -10.4,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false
   },
   {
@@ -3270,7 +3207,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
