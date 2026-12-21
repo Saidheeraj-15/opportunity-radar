@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:40+00:00",
+ "updated": "2026-12-21T09:30+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -11,11 +11,11 @@
   },
   "Internshala: VLSI": {
    "ok": true,
-   "seen": 299
+   "seen": 301
   },
   "Internshala: electronics": {
    "ok": true,
-   "seen": 337
+   "seen": 340
   },
   "WikiCFP: semiconductor": {
    "ok": true,
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -123,7 +123,7 @@
    "deadline": "2026-12-21",
    "priority": 46.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 54,
    "worth_label": "Decent"
@@ -163,7 +163,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -247,7 +247,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -270,7 +270,7 @@
    "deadline": "2027-01-21",
    "priority": 32.8,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -289,7 +289,7 @@
    "deadline": "2026-12-22",
    "priority": 32.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -310,7 +310,7 @@
    "deadline": "2027-01-02",
    "priority": 30.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -331,7 +331,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -541,7 +541,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -623,7 +623,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -709,7 +709,7 @@
    "deadline": "2027-07-07",
    "priority": 16.8,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -731,6 +731,27 @@
    "priority": 14.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
+   "notified": false
+  },
+  {
+   "id": "538454ffb568",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Singapore Polytechnic Wafer Fabrication in Semiconductor Industry (February 2027)",
+   "url": "https://semiconductorcalendar.com/events/2027-02-22-singapore-polytechnic-wafer-fabrication-in-semiconductor-industry-february-2027-singapore-singapore/",
+   "worth": 41,
+   "worth_label": "Marginal",
+   "fit": 26,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-02-22",
+   "priority": 14.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -770,7 +791,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -791,7 +812,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -812,7 +833,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -877,7 +898,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -898,7 +919,28 @@
    "deadline": "2027-03-01",
    "priority": 10.8,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
+   "id": "2ef5af154939",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Oxford Instruments OI Academy: Semiconductor Workflows from Fabrication to Characterization",
+   "url": "https://semiconductorcalendar.com/events/2027-01-27-oxford-instruments-oi-academy-semiconductor-workflows-from-fabrication-to-characterization-online/",
+   "worth": 40,
+   "worth_label": "Marginal",
+   "fit": 18,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-27",
+   "priority": 10.8,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -920,25 +962,6 @@
    "priority": 9.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
-  },
-  {
-   "id": "75fd0cad021a",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "SPTA Practical Photolithography Training (December 2026)",
-   "url": "https://semiconductorcalendar.com/events/2026-12-20-spta-practical-photolithography-training-december-2026-suwon-south-korea/",
-   "fit": 10,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": "2026-12-20",
-   "priority": 8.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
    "notified": false
   },
   {
@@ -1085,7 +1108,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -1165,9 +1188,30 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 34,
+   "worth_label": "Skip"
+  },
+  {
+   "id": "fcd1f5390ab4",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: India",
+   "date_label": "Starts",
+   "note": "",
+   "title": "TIFR Winter School on Experimental High Energy Physics 2027",
+   "url": "https://www.tifr.res.in/ehep2027/instrumentation.html",
+   "fit": 6,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-11",
+   "priority": 4.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-21",
+   "notified": false,
+   "worth": 33,
    "worth_label": "Skip"
   },
   {
@@ -1207,7 +1251,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1438,7 +1482,7 @@
    "deadline": "2027-01-21",
    "priority": 2.8,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -1460,6 +1504,48 @@
    "priority": 2.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
+   "notified": false
+  },
+  {
+   "id": "b24d619ebb9a",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "VLSI TSA 2027 (International VLSI Symposium on Technology, Systems and Applications)",
+   "url": "https://semiconductorcalendar.com/events/2027-04-12-vlsi-tsa-2027-international-vlsi-symposium-on-technology-systems-and-applications-hsinchu-taiwan/",
+   "worth": 33,
+   "worth_label": "Skip",
+   "fit": 18,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-04-12",
+   "priority": 2.8,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
+   "id": "5f0c39510f99",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "GROWTH UK Webinar 19: Applications of Scanning Probe Techniques for Elucidating Properties of Thin Films",
+   "url": "https://semiconductorcalendar.com/events/2027-01-13-growth-uk-webinar-19-applications-of-scanning-probe-techniques-for-elucidating-properties-of-thin-films-online/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-13",
+   "priority": 2.8,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -1562,7 +1648,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1589,27 +1675,6 @@
    "notified": false
   },
   {
-   "id": "fcd1f5390ab4",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Starts",
-   "note": "",
-   "title": "TIFR Winter School on Experimental High Energy Physics 2027",
-   "url": "https://www.tifr.res.in/ehep2027/instrumentation.html",
-   "fit": 6,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": "2027-01-11",
-   "priority": -1.2,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
-   "notified": false,
-   "worth": 33,
-   "worth_label": "Skip"
-  },
-  {
    "id": "567a410fec13",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -1627,7 +1692,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -1646,7 +1711,7 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1724,7 +1789,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1745,7 +1810,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1766,7 +1831,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1787,7 +1852,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1808,7 +1873,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1829,7 +1894,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1850,7 +1915,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2377,7 +2442,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -2654,6 +2719,90 @@
    "notified": false
   },
   {
+   "id": "ad9e4397b853",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "AI Semiconductor Materials World 2027 (Tokyo Show)",
+   "url": "https://semiconductorcalendar.com/events/2027-10-27-ai-semiconductor-materials-world-2027-tokyo-show-chiba-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-10-27",
+   "priority": -2.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
+   "id": "790a5ce2fb55",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "EMC 2027 (Electronic Materials Conference)",
+   "url": "https://semiconductorcalendar.com/events/2027-06-23-emc-2027-electronic-materials-conference-minneapolis-minnesota-united-states/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-06-23",
+   "priority": -2.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
+   "id": "399064288952",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "KISTEC Advanced Semiconductor Packaging Technologies for System Performance",
+   "url": "https://semiconductorcalendar.com/events/2027-02-12-kistec-advanced-semiconductor-packaging-technologies-for-system-performance-ebina-japan/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-02-12",
+   "priority": -2.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
+   "id": "6f1bfea4c3a8",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Coffee & Chips: Introduction to CC-NorChip (Horten, January 2027)",
+   "url": "https://semiconductorcalendar.com/events/2027-01-15-coffee-and-chips-introduction-to-cc-norchip-horten-january-2027-horten-norway/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-15",
+   "priority": -2.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "notified": false
+  },
+  {
    "id": "e9ddc83c6d91",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -2772,7 +2921,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -2816,7 +2965,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -2925,24 +3074,24 @@
    "notified": false
   },
   {
-   "id": "9212100a3f1e",
+   "id": "6195ebe50489",
    "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
    "note": "",
-   "title": "ISED 2026 (International Conference on Intelligent Systems and Embedded Design)",
-   "url": "https://cms.nitw.ac.in/conference/ised2026/",
-   "worth": 18,
+   "title": "The Future of UK Resilience: Rethinking Semiconductor Supply Chains 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-04-the-future-of-uk-resilience-rethinking-semiconductor-supply-chains-2027-london-united-kingdom/",
+   "worth": 28,
    "worth_label": "Skip",
-   "fit": 5,
-   "difficulty": 58,
-   "difficulty_label": "Hard",
+   "fit": 10,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
    "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-20",
-   "priority": -6.2,
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "where": "",
+   "deadline": "2027-02-04",
+   "priority": -5.2,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -3188,7 +3337,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
@@ -3354,7 +3503,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
@@ -3378,6 +3527,27 @@
    "priority": -16.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "9a85830f39fd",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Shizuoka Roundtable: Synthesis and Applications of Semiconductor Quantum Dots",
+   "url": "https://semiconductorcalendar.com/events/2027-01-26-shizuoka-roundtable-synthesis-and-applications-of-semiconductor-quantum-dots-fukuroi-japan/",
+   "worth": 20,
+   "worth_label": "Skip",
+   "fit": 4,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-01-26",
+   "priority": -16.0,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "notified": false
   },
   {
