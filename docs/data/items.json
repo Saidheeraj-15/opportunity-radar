@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T09:26+00:00",
+ "updated": "2026-12-23T09:00+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
-   "seen": 30
+   "seen": 28
   },
   "SemiconductorCalendar: new additions": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "WikiCFP: semiconductor": {
    "ok": true,
-   "seen": 23
+   "seen": 21
   }
  },
  "items": [
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -142,7 +142,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -226,7 +226,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -253,27 +253,6 @@
    "notified": false
   },
   {
-   "id": "452deb73c9ae",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: India",
-   "date_label": "Ends",
-   "note": "",
-   "title": "IEEE International Conference on Emerging Electronics (ICEE 2026)",
-   "url": "https://ieee-icee.org/",
-   "fit": 39,
-   "difficulty": 46,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2026-12-22",
-   "priority": 32.6,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
-   "notified": false,
-   "worth": 44,
-   "worth_label": "Marginal"
-  },
-  {
    "id": "96345737855d",
    "kind": "conference",
    "source": "Pinned (hand-checked)",
@@ -289,7 +268,7 @@
    "deadline": "2027-01-02",
    "priority": 30.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -310,7 +289,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -520,7 +499,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -542,6 +521,27 @@
    "priority": 20.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
+   "notified": false
+  },
+  {
+   "id": "f442f2184f58",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE EDTM 2027 Short Courses",
+   "url": "https://semiconductorcalendar.com/events/2027-03-08-ieee-edtm-2027-short-courses-fukuoka-japan/",
+   "worth": 44,
+   "worth_label": "Marginal",
+   "fit": 35,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-03-08",
+   "priority": 19.8,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -602,7 +602,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -730,7 +730,7 @@
    "deadline": "2027-02-22",
    "priority": 14.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -770,7 +770,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -791,7 +791,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -812,7 +812,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -877,7 +877,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -919,7 +919,7 @@
    "deadline": "2027-01-27",
    "priority": 10.8,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -1028,6 +1028,27 @@
    "notified": false
   },
   {
+   "id": "5f0c39510f99",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "GROWTH UK Webinar 19: Applications of Scanning Probe Techniques for Elucidating Properties of Thin Films",
+   "url": "https://semiconductorcalendar.com/events/2027-01-13-growth-uk-webinar-19-applications-of-scanning-probe-techniques-for-elucidating-properties-of-thin-films-online/",
+   "worth": 35,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-13",
+   "priority": 8.8,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
+   "notified": false
+  },
+  {
    "id": "187766047350",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -1087,7 +1108,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -1167,7 +1188,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1188,31 +1209,10 @@
    "deadline": "2027-01-11",
    "priority": 4.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
-  },
-  {
-   "id": "c646b4fbcc85",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "AndTech Epoxy Curing Agents for Semiconductor Encapsulation 2026",
-   "url": "https://semiconductorcalendar.com/events/2026-12-22-andtech-epoxy-curing-agents-for-semiconductor-encapsulation-2026-online/",
-   "worth": 31,
-   "worth_label": "Skip",
-   "fit": 10,
-   "difficulty": 30,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2026-12-22",
-   "priority": 4.0,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "notified": false
   },
   {
    "id": "db681af7c708",
@@ -1230,7 +1230,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1503,28 +1503,7 @@
    "deadline": "2027-04-12",
    "priority": 2.8,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "notified": false
-  },
-  {
-   "id": "5f0c39510f99",
-   "kind": "conference",
-   "source": "SemiconductorCalendar: new additions",
-   "date_label": "Starts",
-   "note": "",
-   "title": "GROWTH UK Webinar 19: Applications of Scanning Probe Techniques for Elucidating Properties of Thin Films",
-   "url": "https://semiconductorcalendar.com/events/2027-01-13-growth-uk-webinar-19-applications-of-scanning-probe-techniques-for-elucidating-properties-of-thin-films-online/",
-   "worth": 35,
-   "worth_label": "Skip",
-   "fit": 10,
-   "difficulty": 18,
-   "difficulty_label": "Easy",
-   "verdict": "Low priority",
-   "where": "Online",
-   "deadline": "2027-01-13",
-   "priority": 2.8,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -1627,7 +1606,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1671,7 +1650,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -1690,7 +1669,7 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1768,7 +1747,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1789,7 +1768,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1810,7 +1789,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1831,7 +1810,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1852,7 +1831,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1873,7 +1852,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1894,7 +1873,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2421,7 +2400,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -2715,7 +2694,7 @@
    "deadline": "2027-10-27",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -2736,7 +2715,7 @@
    "deadline": "2027-06-23",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -2757,7 +2736,7 @@
    "deadline": "2027-02-12",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -2778,7 +2757,7 @@
    "deadline": "2027-01-15",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -2900,7 +2879,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -2944,7 +2923,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -3070,7 +3049,7 @@
    "deadline": "2027-02-04",
    "priority": -5.2,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -3316,7 +3295,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
@@ -3404,6 +3383,27 @@
    "notified": false
   },
   {
+   "id": "44ee41b43fa8",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IMAPS PNW Chapter: Package Design for AI Accelerators: Stacking Intelligence Chip-by-Chip",
+   "url": "https://semiconductorcalendar.com/events/2026-12-17-imaps-pnw-chapter-package-design-for-ai-accelerators-stacking-intelligence-chip-by-chip-online/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": null,
+   "priority": -10.0,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "notified": false
+  },
+  {
    "id": "9ef60ac769d8",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -3482,7 +3482,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
@@ -3526,7 +3526,7 @@
    "deadline": "2027-01-26",
    "priority": -16.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "notified": false
   },
   {
