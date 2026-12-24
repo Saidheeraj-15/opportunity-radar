@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:00+00:00",
+ "updated": "2026-12-24T09:12+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -10,12 +10,12 @@
    "seen": 25
   },
   "Internshala: VLSI": {
-   "ok": true,
-   "seen": 301
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://internshala.com/internships/vlsi-internship/"
   },
   "Internshala: electronics": {
-   "ok": true,
-   "seen": 340
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://internshala.com/internships/electronics-internship"
   },
   "WikiCFP: semiconductor": {
    "ok": true,
@@ -102,10 +102,73 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
+  },
+  {
+   "id": "b5705a53e5fa",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Silvaco Webinar: Agentic AI for Semiconductor Simulation (Beijing time slot)",
+   "url": "https://semiconductorcalendar.com/events/2027-01-21-silvaco-webinar-agentic-ai-for-semiconductor-simulation-beijing-time-slot-online/",
+   "worth": 62,
+   "worth_label": "Strong",
+   "fit": 52,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "Online",
+   "deadline": "2027-01-21",
+   "priority": 44.8,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
+  },
+  {
+   "id": "111cb58d5161",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Silvaco Webinar: Agentic AI for Semiconductor Simulation (Paris time slot)",
+   "url": "https://semiconductorcalendar.com/events/2027-01-21-silvaco-webinar-agentic-ai-for-semiconductor-simulation-paris-time-slot-online/",
+   "worth": 62,
+   "worth_label": "Strong",
+   "fit": 52,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "Online",
+   "deadline": "2027-01-21",
+   "priority": 44.8,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
+  },
+  {
+   "id": "673527e6c0e0",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Silvaco Webinar: Agentic AI for Semiconductor Simulation (Santa Clara time slot)",
+   "url": "https://semiconductorcalendar.com/events/2027-01-21-silvaco-webinar-agentic-ai-for-semiconductor-simulation-santa-clara-time-slot-online/",
+   "worth": 62,
+   "worth_label": "Strong",
+   "fit": 52,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "Online",
+   "deadline": "2027-01-21",
+   "priority": 44.8,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
   },
   {
    "id": "ed2237d4d948",
@@ -142,7 +205,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -226,7 +289,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -268,7 +331,7 @@
    "deadline": "2027-01-02",
    "priority": 30.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -289,7 +352,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -334,6 +397,27 @@
    "priority": 27.8,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
+   "notified": false
+  },
+  {
+   "id": "e4747d026c8b",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "3rd EU-Japan Digital Week Semiconductor Workshop 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-08-3rd-eu-japan-digital-week-semiconductor-workshop-2027-tokyo-japan/",
+   "worth": 51,
+   "worth_label": "Decent",
+   "fit": 35,
+   "difficulty": 18,
+   "difficulty_label": "Easy",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-02-08",
+   "priority": 27.8,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -499,7 +583,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -524,6 +608,27 @@
    "notified": false
   },
   {
+   "id": "3bea471c9163",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "NI Semiconductor Test Seminar Limerick 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-25-ni-semiconductor-test-seminar-limerick-2027-limerick-ireland/",
+   "worth": 45,
+   "worth_label": "Marginal",
+   "fit": 32,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-02-25",
+   "priority": 20.0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
+  },
+  {
    "id": "f442f2184f58",
    "kind": "conference",
    "source": "SemiconductorCalendar: new additions",
@@ -541,7 +646,7 @@
    "deadline": "2027-03-08",
    "priority": 19.8,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -602,7 +707,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -770,7 +875,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -791,7 +896,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -812,7 +917,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -877,7 +982,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -1108,7 +1213,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -1188,7 +1293,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1209,7 +1314,7 @@
    "deadline": "2027-01-11",
    "priority": 4.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1230,7 +1335,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1503,7 +1608,7 @@
    "deadline": "2027-04-12",
    "priority": 2.8,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -1606,7 +1711,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1650,7 +1755,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -1669,7 +1774,7 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -2694,7 +2799,7 @@
    "deadline": "2027-10-27",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -2715,7 +2820,7 @@
    "deadline": "2027-06-23",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -2758,6 +2863,48 @@
    "priority": -2.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
+   "notified": false
+  },
+  {
+   "id": "0d9dbca29c31",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "POEMS Semiconductor Spring School 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-03-30-poems-semiconductor-spring-school-2027-caparica-portugal/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-03-30",
+   "priority": -2.0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
+  },
+  {
+   "id": "927fd7a3d922",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Science & Technology Seminar: Fluorine Materials in Semiconductor Manufacturing 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-02-24-science-and-technology-seminar-fluorine-materials-in-semiconductor-manufacturing-2027-online/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-02-24",
+   "priority": -2.0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -2879,7 +3026,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -2923,7 +3070,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -3278,6 +3425,27 @@
    "notified": false
   },
   {
+   "id": "fe78a05b9dc3",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "CEA-Leti Innovation Days Korea 2027 (LID Korea)",
+   "url": "https://semiconductorcalendar.com/events/2027-02-18-cea-leti-innovation-days-korea-2027-lid-korea-seoul-south-korea/",
+   "worth": 27,
+   "worth_label": "Skip",
+   "fit": 4,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": "2027-02-18",
+   "priority": -8.0,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "notified": false
+  },
+  {
    "id": "72b59609b6fc",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -3295,7 +3463,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -3400,7 +3568,7 @@
    "deadline": null,
    "priority": -10.0,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false
   },
   {
@@ -3482,7 +3650,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
