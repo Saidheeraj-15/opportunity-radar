@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:12+00:00",
+ "updated": "2026-12-25T09:24+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -10,12 +10,12 @@
    "seen": 25
   },
   "Internshala: VLSI": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://internshala.com/internships/vlsi-internship/"
+   "ok": true,
+   "seen": 302
   },
   "Internshala: electronics": {
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://internshala.com/internships/electronics-internship"
+   "ok": true,
+   "seen": 341
   },
   "WikiCFP: semiconductor": {
    "ok": true,
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -125,7 +125,7 @@
    "deadline": "2027-01-21",
    "priority": 44.8,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -146,7 +146,7 @@
    "deadline": "2027-01-21",
    "priority": 44.8,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -167,7 +167,7 @@
    "deadline": "2027-01-21",
    "priority": 44.8,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -205,7 +205,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -289,7 +289,7 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 55,
    "worth_label": "Decent"
@@ -331,7 +331,7 @@
    "deadline": "2027-01-02",
    "priority": 30.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -352,7 +352,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -417,7 +417,7 @@
    "deadline": "2027-02-08",
    "priority": 27.8,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -583,7 +583,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -625,7 +625,7 @@
    "deadline": "2027-02-25",
    "priority": 20.0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -646,7 +646,7 @@
    "deadline": "2027-03-08",
    "priority": 19.8,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -707,7 +707,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -875,7 +875,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -896,7 +896,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -917,7 +917,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -982,7 +982,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -1213,7 +1213,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -1293,7 +1293,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1314,7 +1314,7 @@
    "deadline": "2027-01-11",
    "priority": 4.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1335,7 +1335,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1711,7 +1711,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1755,7 +1755,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -1774,7 +1774,7 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
@@ -1852,7 +1852,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1873,7 +1873,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1894,7 +1894,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1915,7 +1915,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1936,7 +1936,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1957,7 +1957,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1978,7 +1978,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2505,7 +2505,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -2799,7 +2799,7 @@
    "deadline": "2027-10-27",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -2820,7 +2820,7 @@
    "deadline": "2027-06-23",
    "priority": -2.0,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -2883,7 +2883,7 @@
    "deadline": "2027-03-30",
    "priority": -2.0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -2904,7 +2904,7 @@
    "deadline": "2027-02-24",
    "priority": -2.0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3026,7 +3026,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -3070,7 +3070,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3197,6 +3197,27 @@
    "priority": -5.2,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
+   "notified": false
+  },
+  {
+   "id": "92fa11f7dec0",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "Freestanding Oxide Membranes and 2D Materials for Electronic Applications",
+   "url": "https://semiconductorcalendar.com/events/2026-12-23-freestanding-oxide-membranes-and-2d-materials-for-electronic-applications-mumbai-india/",
+   "worth": 28,
+   "worth_label": "Skip",
+   "fit": 10,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": -5.2,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3442,7 +3463,7 @@
    "deadline": "2027-02-18",
    "priority": -8.0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3463,7 +3484,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3568,7 +3589,7 @@
    "deadline": null,
    "priority": -10.0,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false
   },
   {
@@ -3650,7 +3671,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
