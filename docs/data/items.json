@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:24+00:00",
+ "updated": "2026-12-26T08:56+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -102,7 +102,7 @@
    "deadline": "2027-06-03",
    "priority": 51.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 65,
    "worth_label": "Strong"
@@ -205,7 +205,7 @@
    "deadline": "2027-06-02",
    "priority": 42.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 59,
    "worth_label": "Decent"
@@ -289,9 +289,30 @@
    "deadline": "2027-01-29",
    "priority": 37.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 55,
+   "worth_label": "Decent"
+  },
+  {
+   "id": "96345737855d",
+   "kind": "conference",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Starts",
+   "note": "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org.",
+   "title": "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)",
+   "url": "https://vlsid.org/",
+   "fit": 40,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Maybe",
+   "where": "",
+   "deadline": "2027-01-02",
+   "priority": 36.8,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26",
+   "notified": false,
+   "worth": 48,
    "worth_label": "Decent"
   },
   {
@@ -316,27 +337,6 @@
    "notified": false
   },
   {
-   "id": "96345737855d",
-   "kind": "conference",
-   "source": "Pinned (hand-checked)",
-   "date_label": "Starts",
-   "note": "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org.",
-   "title": "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)",
-   "url": "https://vlsid.org/",
-   "fit": 40,
-   "difficulty": 38,
-   "difficulty_label": "Medium",
-   "verdict": "Maybe",
-   "where": "",
-   "deadline": "2027-01-02",
-   "priority": 30.8,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
-   "notified": false,
-   "worth": 48,
-   "worth_label": "Decent"
-  },
-  {
    "id": "79948642936b",
    "kind": "internship",
    "source": "Pinned (hand-checked)",
@@ -352,7 +352,7 @@
    "deadline": null,
    "priority": 29.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 48,
    "worth_label": "Decent"
@@ -583,7 +583,7 @@
    "deadline": "2028-06-19",
    "priority": 21.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 44,
    "worth_label": "Marginal"
@@ -707,7 +707,7 @@
    "deadline": "2027-03-01",
    "priority": 17.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 42,
    "worth_label": "Marginal"
@@ -875,7 +875,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -896,7 +896,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -917,7 +917,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 38,
    "worth_label": "Marginal"
@@ -982,7 +982,7 @@
    "deadline": null,
    "priority": 12.0,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -1213,7 +1213,7 @@
    "deadline": "2027-01-31",
    "priority": 6.8,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -1293,7 +1293,7 @@
    "deadline": "2027-03-15",
    "priority": 5.6,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1314,7 +1314,7 @@
    "deadline": "2027-01-11",
    "priority": 4.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 33,
    "worth_label": "Skip"
@@ -1335,7 +1335,7 @@
    "deadline": "2027-01-27",
    "priority": 3.8,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 34,
    "worth_label": "Skip"
@@ -1711,7 +1711,7 @@
    "deadline": "2027-02-04",
    "priority": -0.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1755,7 +1755,7 @@
    "deadline": "2027-01-29",
    "priority": -1.2,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -1774,10 +1774,31 @@
    "deadline": "2027-01-04",
    "priority": -1.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 29,
    "worth_label": "Skip"
+  },
+  {
+   "id": "c2ae3c80537f",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "IEEE IST CAS/SSCS Microelectronics Talks 2026",
+   "url": "https://semiconductorcalendar.com/events/2026-12-10-ieee-ist-cas-sscs-microelectronics-talks-2026-lisbon-portugal/",
+   "worth": 31,
+   "worth_label": "Skip",
+   "fit": 14,
+   "difficulty": 38,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "",
+   "deadline": null,
+   "priority": -1.2,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "notified": false
   },
   {
    "id": "97df96cf3615",
@@ -1852,7 +1873,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1873,7 +1894,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1894,7 +1915,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1915,7 +1936,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1936,7 +1957,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1957,7 +1978,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -1978,7 +1999,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 30,
    "worth_label": "Skip"
@@ -2505,7 +2526,7 @@
    "deadline": null,
    "priority": -2.0,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -2883,7 +2904,7 @@
    "deadline": "2027-03-30",
    "priority": -2.0,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -3026,7 +3047,7 @@
    "deadline": "2027-08-19",
    "priority": -5.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 28,
    "worth_label": "Skip"
@@ -3070,7 +3091,7 @@
    "deadline": "2027-01-23",
    "priority": -5.2,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -3217,7 +3238,7 @@
    "deadline": null,
    "priority": -5.2,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -3484,7 +3505,7 @@
    "deadline": "2027-02-19",
    "priority": -9.2,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false
   },
   {
@@ -3656,6 +3677,27 @@
    "notified": false
   },
   {
+   "id": "2a0e9e7a3f81",
+   "kind": "conference",
+   "source": "SemiconductorCalendar: new additions",
+   "date_label": "Starts",
+   "note": "",
+   "title": "MEAD Techniques for Handling Noise and Variability in Analog Circuits 2027",
+   "url": "https://semiconductorcalendar.com/events/2027-01-18-mead-techniques-for-handling-noise-and-variability-in-analog-circuits-2027-online/",
+   "worth": 24,
+   "worth_label": "Skip",
+   "fit": 0,
+   "difficulty": 30,
+   "difficulty_label": "Medium",
+   "verdict": "Low priority",
+   "where": "Online",
+   "deadline": "2027-01-18",
+   "priority": -12.0,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "notified": false
+  },
+  {
    "id": "373cb4fda38e",
    "kind": "conference",
    "source": "SemiconductorCalendar: India",
@@ -3671,7 +3713,7 @@
    "deadline": "2027-05-21",
    "priority": -15.2,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified": false,
    "worth": 22,
    "worth_label": "Skip"
