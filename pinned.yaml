@@ -2,6 +2,9 @@
 # can be set by hand. Add your own here whenever you hear about something the collector misses.
 items:
   - title: "Science Academies Summer Research Fellowship 2027 (IASc / INSA / NASI)"
+    mode: "Offline"
+    place: "India"
+    india: true
     url: "https://www.ias.ac.in/"
     kind: internship
     deadline: 2026-11-30
@@ -10,6 +13,9 @@ items:
     note: "Closes 30 Nov 2026. Reported rules: 65% average from Class X onward and one teacher recommendation. Fit depends on picking a guide who works on devices or materials. Check eligible years on the official site."
     text: "Two-month research fellowship under an approved scientist guide, open to B.Tech students. Travel and living supported."
   - title: "VLSID 2027: 40th International Conference on VLSI Design (Bengaluru)"
+    mode: "Offline"
+    place: "Bengaluru, India"
+    india: true
     url: "https://vlsid.org/"
     kind: conference
     deadline: 2027-01-02
@@ -18,6 +24,9 @@ items:
     note: "2 to 6 Jan 2027, Sheraton Grand Whitefield. Mostly circuits and EDA with some technology sessions. Check registration and fellowship status on vlsid.org."
     text: "India's flagship VLSI design and embedded systems conference, run by the VLSI Society of India. Paid registration."
   - title: "Micron India internships: check the university recruiting page"
+    mode: "Offline"
+    place: "India"
+    india: true
     url: "https://in.micron.com/careers/university-recruiting/internships"
     kind: internship
     fit: 55

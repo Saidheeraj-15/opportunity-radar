@@ -52,3 +52,7 @@ off_profile:   # things that lower fit
   embedded: -5
 local_places: [hyderabad, vijayawada, guntur, amaravati, mangalagiri, visakhapatnam, vizag, andhra, tirupati]
 alert_min_fit: 45   # only alert on items at or above this fit
+# outside India (or location unknown): minimum fit % needed to be shown
+india_min_fit: 10
+abroad_online_min_fit: 45
+abroad_offline_min_fit: 70

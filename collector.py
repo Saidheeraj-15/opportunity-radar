@@ -6,7 +6,8 @@ from urllib.parse import urljoin, urlparse, parse_qs, parse_qsl, urlencode, urlu
 
 import requests, yaml, feedparser
 from bs4 import BeautifulSoup
-from scoring import passes_gate, score, with_overrides, MONTHS
+from scoring import passes_gate, score, with_overrides, MONTHS, PROFILE
+from location import from_text, from_event_page, visible
 
 ROOT = Path(__file__).parent
 UA = {"User-Agent": "Mozilla/5.0 (personal opportunity-radar)"}
@@ -113,6 +114,30 @@ def from_calendar(src):
 FETCHERS = {"rss": from_rss, "links": from_links, "calendar": from_calendar}
 
 
+def is_listing_page(url):
+    """Category/search pages that the link scraper mistakes for opportunities."""
+    if "internshala.com" in url: return "/internship/detail/" not in url
+    if "wikicfp.com" in url: return "event.showcfp" not in url
+    return False
+
+
+def add_location(item, pinned):
+    """Fill mode/place/india. Event pages are read once, then remembered."""
+    if pinned.get("mode"):
+        item.update(mode=pinned["mode"], place=pinned.get("place", ""), india=pinned.get("india"))
+        return
+    if item.get("loc_checked"):
+        return
+    item.update(from_text(item["title"], pinned.get("text", ""), item["url"]))
+    if "semiconductorcalendar.com/events/" in item["url"]:
+        try:
+            found = from_event_page(item["url"])
+        except Exception:
+            return  # try again next run
+        if found:
+            item.update(found, loc_checked=True)
+
+
 def demo_candidates():
     yield "internship", "Demo", {"title": "TCAD Simulation Intern: Wide Bandgap Power Devices",
         "url": "https://example.com/1", "text": "Silvaco TCAD, Ga2O3 Schottky diodes. Stipend. Apply by 20 Dec 2026. Hyderabad."}
@@ -137,6 +162,7 @@ def pinned_items():
             "title": p["title"], "url": p["url"], "text": p.get("text", ""), "pinned": True,
             "deadline": d.isoformat() if hasattr(d, "isoformat") else d,
             "date_label": "Starts" if p["kind"] == "conference" else "Due",
+            "mode": p.get("mode"), "place": p.get("place", ""), "india": p.get("india"),
             "fit": p.get("fit"), "difficulty": p.get("difficulty"), "note": p.get("note", "")}
 
 
@@ -193,6 +219,7 @@ def main():
                          "title": it["title"][:160], "url": it["url"], **s,
                          "first_seen": prev.get("first_seen", today.isoformat()),
                          "last_seen": today.isoformat(), "notified": prev.get("notified", False)}
+        add_location(existing[iid], it)
 
     keep = []
     for i in existing.values():
@@ -200,6 +227,11 @@ def main():
             continue  # expired
         if (today - date.fromisoformat(i["last_seen"])).days > 45:
             continue  # gone from sources
+        if is_listing_page(i["url"]):
+            continue
+        if "mode" not in i or not i.get("loc_checked") and "semiconductorcalendar.com/events/" in i["url"]:
+            add_location(i, {})  # items saved before locations existed
+        i["show"] = visible(i, PROFILE)
         keep.append(i)
     keep.sort(key=lambda i: -i["priority"])
 
