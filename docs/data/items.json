@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:41+00:00",
+ "updated": "2026-12-28T09:01+00:00",
  "sources": {
   "SemiconductorCalendar: India": {
    "ok": true,
@@ -20,6 +20,10 @@
   "WikiCFP: semiconductor": {
    "ok": true,
    "seen": 21
+  },
+  "WikiCFP: photovoltaics": {
+   "ok": true,
+   "seen": 18
   }
  },
  "items": [
@@ -42,7 +46,11 @@
    "priority": 73.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": true
   },
   {
    "id": "01bfb1003617",
@@ -63,7 +71,36 @@
    "priority": 69.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": true
+  },
+  {
+   "id": "1ef92a6465f4",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "Mid-December early screening has passed. One job board lists 12 Jan 2027 as closing, a university notice says March. Apply before 12 Jan. 2028 graduates get priority.",
+   "title": "TSMC DNA Internship 2027",
+   "url": "https://careers.tsmc.com/en_US/careers/JobDetail/2027-TSMC-DNA-Internship/22835",
+   "worth": 62,
+   "worth_label": "Strong",
+   "fit": 80,
+   "difficulty": 70,
+   "difficulty_label": "Very hard",
+   "verdict": "Stretch",
+   "where": "",
+   "deadline": "2027-01-12",
+   "priority": 58.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Taiwan",
+   "india": false,
+   "show": true
   },
   {
    "id": "87696166dae5",
@@ -84,7 +121,11 @@
    "priority": 52.8,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "5fba20564336",
@@ -105,7 +146,36 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 65,
-   "worth_label": "Strong"
+   "worth_label": "Strong",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
+  },
+  {
+   "id": "3f7fca0c58d1",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "Apply on jncasr.ac.in by 15 Jan 2027. Two months between April and July, Rs 12,500 a month. Needs a teacher recommendation.",
+   "title": "JNCASR Summer Research Fellowship 2027",
+   "url": "https://iitianvibes.com/blog/deadline-desk/jncasr-srfp-2027/",
+   "worth": 56,
+   "worth_label": "Decent",
+   "fit": 60,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Stretch",
+   "where": "",
+   "deadline": "2027-01-15",
+   "priority": 46.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Bengaluru, India",
+   "india": true,
+   "show": true
   },
   {
    "id": "b5705a53e5fa",
@@ -126,7 +196,11 @@
    "priority": 44.8,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": true
   },
   {
    "id": "111cb58d5161",
@@ -147,7 +221,11 @@
    "priority": 44.8,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": true
   },
   {
    "id": "673527e6c0e0",
@@ -168,7 +246,11 @@
    "priority": 44.8,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": true
   },
   {
    "id": "ed2237d4d948",
@@ -187,7 +269,11 @@
    "priority": 43.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c3cf77ae424b",
@@ -208,7 +294,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 59,
-   "worth_label": "Decent"
+   "worth_label": "Decent",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "f0d3e90105a4",
@@ -229,7 +319,36 @@
    "priority": 41.8,
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
+  },
+  {
+   "id": "d70b9649c552",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "Apply 28 Dec 2026 to 15 Jan 2027. June-July cohort exists. NT$30,000 a month. Two referees must submit by the deadline. Pick a devices or materials mentor.",
+   "title": "TIIP 2027: Taiwan International Internship Program (Academia Sinica)",
+   "url": "https://opportunitiesguide.com/scholarships/tiip-internship/",
+   "worth": 51,
+   "worth_label": "Decent",
+   "fit": 60,
+   "difficulty": 65,
+   "difficulty_label": "Hard",
+   "verdict": "Stretch",
+   "where": "",
+   "deadline": "2027-01-15",
+   "priority": 40.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Taipei, Taiwan",
+   "india": false,
+   "show": true
   },
   {
    "id": "aa5e1cbb2269",
@@ -250,7 +369,11 @@
    "priority": 38.2,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d019b6c3d562",
@@ -271,7 +394,11 @@
    "priority": 38.0,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ca0d935fd16c",
@@ -292,7 +419,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 55,
-   "worth_label": "Decent"
+   "worth_label": "Decent",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "96345737855d",
@@ -313,7 +444,86 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 48,
-   "worth_label": "Decent"
+   "worth_label": "Decent",
+   "mode": "Offline",
+   "place": "Bengaluru, India",
+   "india": true,
+   "show": true
+  },
+  {
+   "id": "554a5ac9e986",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "Your host researcher must submit the documents by 29 Jan 2027, so contact one early.",
+   "title": "NIMS Internship 2027 (materials research, Japan)",
+   "url": "https://www.nims.go.jp/eng/hr-development/internship.html",
+   "worth": 51,
+   "worth_label": "Decent",
+   "fit": 60,
+   "difficulty": 65,
+   "difficulty_label": "Hard",
+   "verdict": "Stretch",
+   "where": "",
+   "deadline": "2027-01-29",
+   "priority": 34.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Tsukuba, Japan",
+   "india": false,
+   "show": true
+  },
+  {
+   "id": "43f457fddce5",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "2027 call not announced. Last cycle ran 2 to 22 Feb.",
+   "title": "IIT Kanpur SURGE 2027",
+   "url": "https://surge.iitk.ac.in",
+   "worth": 52,
+   "worth_label": "Decent",
+   "fit": 55,
+   "difficulty": 55,
+   "difficulty_label": "Hard",
+   "verdict": "Long shot",
+   "where": "",
+   "deadline": null,
+   "priority": 33.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Kanpur, India",
+   "india": true,
+   "show": true
+  },
+  {
+   "id": "0e4c91015144",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "2027 call not announced. Last cycle ran 28 Feb to 14 Mar.",
+   "title": "IIT Hyderabad SURE 2027",
+   "url": "https://iith.ac.in",
+   "worth": 52,
+   "worth_label": "Decent",
+   "fit": 55,
+   "difficulty": 55,
+   "difficulty_label": "Hard",
+   "verdict": "Long shot",
+   "where": "Local",
+   "deadline": null,
+   "priority": 33.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Hyderabad, India",
+   "india": true,
+   "show": true
   },
   {
    "id": "36ee5e2b7f76",
@@ -334,7 +544,61 @@
    "priority": 32.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-22",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
+  },
+  {
+   "id": "3ae492c7e331",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "2027 call not announced. Last cycle closed about 2 Mar.",
+   "title": "IIT Madras Summer Fellowship 2027",
+   "url": "https://ssp.iitm.ac.in",
+   "worth": 50,
+   "worth_label": "Decent",
+   "fit": 55,
+   "difficulty": 60,
+   "difficulty_label": "Hard",
+   "verdict": "Long shot",
+   "where": "",
+   "deadline": null,
+   "priority": 31.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Chennai, India",
+   "india": true,
+   "show": true
+  },
+  {
+   "id": "7b85020422c0",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "2027 call not announced. Last cycle closed about 5 Mar.",
+   "title": "IIT Gandhinagar SRIP 2027",
+   "url": "https://srip.iitgn.ac.in",
+   "worth": 50,
+   "worth_label": "Decent",
+   "fit": 50,
+   "difficulty": 50,
+   "difficulty_label": "Hard",
+   "verdict": "Long shot",
+   "where": "",
+   "deadline": null,
+   "priority": 30.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Gandhinagar, India",
+   "india": true,
+   "show": true
   },
   {
    "id": "79948642936b",
@@ -355,7 +619,36 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 48,
-   "worth_label": "Decent"
+   "worth_label": "Decent",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
+  },
+  {
+   "id": "f784afbf59d1",
+   "kind": "internship",
+   "source": "Pinned (hand-checked)",
+   "date_label": "Due",
+   "note": "21 Jun to 6 Aug 2027, so it runs past July. Check eligibility on the official page.",
+   "title": "University of Tokyo summer internship, Kashiwa (UTSIP) 2027",
+   "url": "https://campuslifestyle.org/2026/11/20/university-of-tokyo-summer-internship-2027/",
+   "worth": 43,
+   "worth_label": "Marginal",
+   "fit": 50,
+   "difficulty": 70,
+   "difficulty_label": "Very hard",
+   "verdict": "Long shot",
+   "where": "",
+   "deadline": "2027-01-13",
+   "priority": 28.0,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified": false,
+   "mode": "Offline",
+   "place": "Kashiwa, Japan",
+   "india": false,
+   "show": true
   },
   {
    "id": "e06d5dc3c6db",
@@ -376,7 +669,11 @@
    "priority": 27.8,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "82b2783fb18a",
@@ -397,7 +694,11 @@
    "priority": 27.8,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "e4747d026c8b",
@@ -418,7 +719,11 @@
    "priority": 27.8,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "13ef03cc09a8",
@@ -439,7 +744,11 @@
    "priority": 24.8,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a85ef08fd3f9",
@@ -460,7 +769,11 @@
    "priority": 24.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a352d936a241",
@@ -481,7 +794,11 @@
    "priority": 23.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "5adacf2f1f6c",
@@ -502,7 +819,11 @@
    "priority": 23.0,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "44df10955f0b",
@@ -523,7 +844,11 @@
    "priority": 23.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "96551257f4b2",
@@ -544,7 +869,11 @@
    "priority": 23.0,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "4296b4d8d856",
@@ -565,7 +894,11 @@
    "priority": 23.0,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "395da2f63fc8",
@@ -586,7 +919,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 44,
-   "worth_label": "Marginal"
+   "worth_label": "Marginal",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "9b888a4b7b45",
@@ -605,7 +942,11 @@
    "priority": 20.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "3bea471c9163",
@@ -626,7 +967,11 @@
    "priority": 20.0,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f442f2184f58",
@@ -647,7 +992,11 @@
    "priority": 19.8,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "3319e98ba0e1",
@@ -668,7 +1017,11 @@
    "priority": 17.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "62f501748a72",
@@ -689,7 +1042,11 @@
    "priority": 17.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b127dc20f66a",
@@ -710,7 +1067,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 42,
-   "worth_label": "Marginal"
+   "worth_label": "Marginal",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "d5d9de69eddd",
@@ -731,7 +1092,11 @@
    "priority": 17.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "08c487d9667e",
@@ -752,7 +1117,11 @@
    "priority": 16.8,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "2c7a9b755592",
@@ -773,7 +1142,11 @@
    "priority": 16.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a3b1ffd1f9f2",
@@ -794,7 +1167,11 @@
    "priority": 16.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-22",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "269ce7c2a122",
@@ -815,7 +1192,11 @@
    "priority": 14.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "538454ffb568",
@@ -836,7 +1217,11 @@
    "priority": 14.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "4ce15fffdcea",
@@ -857,70 +1242,11 @@
    "priority": 13.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-17",
-   "notified": false
-  },
-  {
-   "id": "03f9da7ee930",
-   "kind": "conference",
-   "source": "WikiCFP: semiconductor",
-   "date_label": "Starts",
-   "note": "",
-   "title": "semiconductor",
-   "url": "http://www.wikicfp.com/cfp/call?conference=semiconductor",
-   "fit": 32,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": 12.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
    "notified": false,
-   "worth": 38,
-   "worth_label": "Marginal"
-  },
-  {
-   "id": "6c0ee90584f4",
-   "kind": "conference",
-   "source": "WikiCFP: semiconductor",
-   "date_label": "Starts",
-   "note": "",
-   "title": "semiconductor devices",
-   "url": "http://www.wikicfp.com/cfp/call?conference=semiconductor+devices",
-   "fit": 32,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": 12.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 38,
-   "worth_label": "Marginal"
-  },
-  {
-   "id": "f4966576eb6b",
-   "kind": "conference",
-   "source": "WikiCFP: semiconductor",
-   "date_label": "Starts",
-   "note": "",
-   "title": "semiconductor physics",
-   "url": "http://www.wikicfp.com/cfp/call?conference=semiconductor+physics",
-   "fit": 32,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": 12.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 38,
-   "worth_label": "Marginal"
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "15aea8ec81fc",
@@ -941,7 +1267,11 @@
    "priority": 12.0,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "e51c8d1c353f",
@@ -962,28 +1292,11 @@
    "priority": 12.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "notified": false
-  },
-  {
-   "id": "6f6af82926b0",
-   "kind": "conference",
-   "source": "WikiCFP: semiconductor",
-   "date_label": "Starts",
-   "note": "",
-   "title": "semiconductor technology",
-   "url": "http://www.wikicfp.com/cfp/call?conference=semiconductor+technology",
-   "worth": 38,
-   "worth_label": "Marginal",
-   "fit": 32,
-   "difficulty": 50,
-   "difficulty_label": "Hard",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": 12.0,
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "757541c434a4",
@@ -1004,7 +1317,11 @@
    "priority": 10.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-22",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "2ef5af154939",
@@ -1025,7 +1342,11 @@
    "priority": 10.8,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "6c8cc777d1e9",
@@ -1046,7 +1367,11 @@
    "priority": 9.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "313c80f149d2",
@@ -1067,7 +1392,11 @@
    "priority": 8.8,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "8823c787a782",
@@ -1088,7 +1417,11 @@
    "priority": 8.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "243921a3139e",
@@ -1109,7 +1442,11 @@
    "priority": 8.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "6684eb10bac6",
@@ -1130,7 +1467,11 @@
    "priority": 8.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "5f0c39510f99",
@@ -1151,7 +1492,11 @@
    "priority": 8.8,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "187766047350",
@@ -1172,7 +1517,11 @@
    "priority": 7.6,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b2b096dd7989",
@@ -1193,7 +1542,11 @@
    "priority": 6.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b1c1a0cb188b",
@@ -1214,7 +1567,11 @@
    "priority": 6.8,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "387cdcc819b0",
@@ -1233,7 +1590,11 @@
    "priority": 6.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "4c59ebe42a16",
@@ -1254,7 +1615,11 @@
    "priority": 6.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9099d11f31b5",
@@ -1275,7 +1640,11 @@
    "priority": 6.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "51de21c0b241",
@@ -1296,7 +1665,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 34,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "fcd1f5390ab4",
@@ -1317,7 +1690,11 @@
    "last_seen": "2026-12-26",
    "notified": false,
    "worth": 33,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "bb261f05ad00",
@@ -1338,7 +1715,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 29,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": false
   },
   {
    "id": "db681af7c708",
@@ -1359,7 +1740,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 34,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "9fc08edb4b9e",
@@ -1378,7 +1763,11 @@
    "priority": 2.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9cf4916bdade",
@@ -1399,7 +1788,11 @@
    "priority": 2.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "981b4cf598a1",
@@ -1420,7 +1813,11 @@
    "priority": 2.8,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "697abaf569a1",
@@ -1441,7 +1838,11 @@
    "priority": 2.8,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "63c8da7a060c",
@@ -1462,7 +1863,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d8692332046e",
@@ -1483,7 +1888,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "965ce9ec2d75",
@@ -1504,7 +1913,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "30c12f15b779",
@@ -1525,7 +1938,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f9cbb0a9bdd5",
@@ -1546,7 +1963,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "97a2aee5c182",
@@ -1567,7 +1988,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-17",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c4b468b472b4",
@@ -1588,7 +2013,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-22",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f84520d15307",
@@ -1609,7 +2038,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b24d619ebb9a",
@@ -1630,7 +2063,11 @@
    "priority": 2.8,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-24",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "502c5fb0826f",
@@ -1651,7 +2088,11 @@
    "priority": 2.0,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "7f54314080a0",
@@ -1672,7 +2113,11 @@
    "priority": 2.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f267ea2f39cd",
@@ -1693,7 +2138,11 @@
    "priority": 0.8,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "115a24980666",
@@ -1714,7 +2163,11 @@
    "priority": 0.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "7599c080e27c",
@@ -1735,7 +2188,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 30,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Online + offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "d903d23da475",
@@ -1756,7 +2213,11 @@
    "priority": -0.4,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "567a410fec13",
@@ -1777,7 +2238,11 @@
    "priority": -1.2,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Online + offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "c2ae3c80537f",
@@ -1798,7 +2263,11 @@
    "priority": -1.2,
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "97df96cf3615",
@@ -1817,7 +2286,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f2dff8c48a0d",
@@ -1836,7 +2309,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ff451676a6e9",
@@ -1855,154 +2332,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
-  },
-  {
-   "id": "7851beea89a3",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "Internships",
-   "url": "https://internshala.com/internships/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
    "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "b3c3012f5ced",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships",
-   "url": "https://internshala.com/internships/vlsi-internship/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "8742539babac",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships in Delhi",
-   "url": "https://internshala.com/internships/vlsi-internship-in-delhi/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "d589f4012715",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships in Bangalore",
-   "url": "https://internshala.com/internships/vlsi-internship-in-bangalore/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "fd70509dae3e",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships in Hyderabad",
-   "url": "https://internshala.com/internships/vlsi-internship-in-hyderabad/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "Local",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "20ebb571ddc8",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships in Pune",
-   "url": "https://internshala.com/internships/vlsi-internship-in-pune/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
-  },
-  {
-   "id": "e058b7c77c3f",
-   "kind": "internship",
-   "source": "Internshala: VLSI",
-   "date_label": "Due",
-   "note": "",
-   "title": "VLSI Internships in Kolkata",
-   "url": "https://internshala.com/internships/vlsi-internship-in-kolkata/",
-   "fit": 14,
-   "difficulty": 40,
-   "difficulty_label": "Medium",
-   "verdict": "Low priority",
-   "where": "",
-   "deadline": null,
-   "priority": -2.0,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-28",
-   "notified": false,
-   "worth": 30,
-   "worth_label": "Skip"
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "93a424086249",
@@ -2023,7 +2357,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f5d680ff000b",
@@ -2044,7 +2382,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c9e042782348",
@@ -2065,7 +2407,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "10853de14a01",
@@ -2086,7 +2432,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "91fd887cbcd5",
@@ -2107,7 +2457,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "8da222be27c6",
@@ -2128,7 +2482,11 @@
    "priority": -2.0,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-01",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "832a463c377f",
@@ -2149,7 +2507,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d84a5929a25d",
@@ -2170,7 +2532,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "dda21717d29e",
@@ -2191,7 +2557,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-06",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "1a281912ea61",
@@ -2212,7 +2582,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "17ee601e0cc8",
@@ -2233,7 +2607,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "aadb2ec6830c",
@@ -2254,7 +2632,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c8c9bb72f99f",
@@ -2275,7 +2657,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "58b04995d5a6",
@@ -2296,7 +2682,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "cc6735855150",
@@ -2317,7 +2707,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "7d5741bdc94b",
@@ -2338,7 +2732,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f9b8eb9af463",
@@ -2359,7 +2757,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "5ae593138a94",
@@ -2380,7 +2782,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ba09cf088931",
@@ -2401,7 +2807,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "643f2918aeb6",
@@ -2422,7 +2832,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d24d09448554",
@@ -2443,7 +2857,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "8790c7ddda9c",
@@ -2464,7 +2882,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ff30bed4314e",
@@ -2485,7 +2907,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "7da0c8512890",
@@ -2506,7 +2932,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "42353c86a4bd",
@@ -2527,7 +2957,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "394f8ad228c4",
@@ -2548,7 +2982,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c84358285a09",
@@ -2569,7 +3007,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "2e3a8cf6bc88",
@@ -2590,7 +3032,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "36cb328aa371",
@@ -2611,7 +3057,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "8a27dff90de2",
@@ -2632,7 +3082,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "c07b6e708df7",
@@ -2653,7 +3107,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "54dd5ab223e9",
@@ -2674,7 +3132,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "0f6c131df258",
@@ -2695,7 +3157,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b8f170455f4b",
@@ -2716,7 +3182,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "52ab2b89a176",
@@ -2737,7 +3207,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "b284ddd65a21",
@@ -2758,7 +3232,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "80f9796f52dc",
@@ -2779,7 +3257,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "94e64cb2bc77",
@@ -2800,7 +3282,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ad9e4397b853",
@@ -2821,7 +3307,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "790a5ce2fb55",
@@ -2842,7 +3332,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "399064288952",
@@ -2863,7 +3357,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "6f1bfea4c3a8",
@@ -2884,7 +3382,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "0d9dbca29c31",
@@ -2905,7 +3407,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "927fd7a3d922",
@@ -2926,7 +3432,11 @@
    "priority": -2.0,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "e9ddc83c6d91",
@@ -2945,7 +3455,11 @@
    "priority": -3.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a97b5816f8ec",
@@ -2966,7 +3480,11 @@
    "priority": -3.6,
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d33fbd03be49",
@@ -2987,7 +3505,11 @@
    "priority": -4.0,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "f6874b81e436",
@@ -3008,7 +3530,11 @@
    "priority": -4.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "db49e55b0bbd",
@@ -3029,7 +3555,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-20",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "75c760f6dec7",
@@ -3050,7 +3580,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 28,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "06c299c79f5d",
@@ -3071,7 +3605,11 @@
    "priority": -5.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "64cd4dc8767c",
@@ -3092,7 +3630,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "039b5d9a019e",
@@ -3113,7 +3655,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9f04902b67f5",
@@ -3134,7 +3680,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "f005f2d06714",
@@ -3155,7 +3705,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "768813845dec",
@@ -3176,7 +3730,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a13c84866614",
@@ -3197,7 +3755,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "6195ebe50489",
@@ -3218,7 +3780,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "92fa11f7dec0",
@@ -3239,7 +3805,11 @@
    "priority": -5.2,
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "2a0e9e7a3f81",
@@ -3260,7 +3830,11 @@
    "priority": -6.0,
    "first_seen": "2026-12-26",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "5e91cc5fc772",
@@ -3279,7 +3853,11 @@
    "priority": -7.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "e3beee5d3ef0",
@@ -3298,7 +3876,11 @@
    "priority": -7.2,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "6c3d8f3bb6cd",
@@ -3319,7 +3901,11 @@
    "priority": -7.2,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "bb6cb3ca4698",
@@ -3340,7 +3926,11 @@
    "priority": -7.2,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "912483e17b9c",
@@ -3361,7 +3951,11 @@
    "priority": -7.2,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9558989f77f8",
@@ -3382,7 +3976,11 @@
    "priority": -7.2,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "85aec7b43aa9",
@@ -3401,7 +3999,11 @@
    "priority": -8.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "1786622c5fb2",
@@ -3422,7 +4024,11 @@
    "priority": -8.0,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "d59999626d18",
@@ -3443,7 +4049,11 @@
    "priority": -8.0,
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-10",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "246d5b6cd842",
@@ -3464,7 +4074,11 @@
    "priority": -8.0,
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "8b57f31d606e",
@@ -3485,7 +4099,11 @@
    "priority": -8.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "fe78a05b9dc3",
@@ -3506,7 +4124,11 @@
    "priority": -8.0,
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "72b59609b6fc",
@@ -3527,7 +4149,11 @@
    "priority": -9.2,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-28",
-   "notified": false
+   "notified": false,
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": true
   },
   {
    "id": "5f9ef5fb155d",
@@ -3548,7 +4174,11 @@
    "priority": -10.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9309be7ed3ed",
@@ -3569,7 +4199,11 @@
    "priority": -10.0,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-30",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "2614aed496b0",
@@ -3590,7 +4224,11 @@
    "priority": -10.0,
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "0f651964d232",
@@ -3611,7 +4249,11 @@
    "priority": -10.0,
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "44ee41b43fa8",
@@ -3632,7 +4274,11 @@
    "priority": -10.0,
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-25",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9ef60ac769d8",
@@ -3653,7 +4299,11 @@
    "priority": -10.4,
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "ee1fcfd2d81d",
@@ -3674,7 +4324,11 @@
    "priority": -12.0,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-02",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "a377df05e6b5",
@@ -3695,7 +4349,11 @@
    "priority": -12.0,
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "373cb4fda38e",
@@ -3716,7 +4374,11 @@
    "last_seen": "2026-12-28",
    "notified": false,
    "worth": 22,
-   "worth_label": "Skip"
+   "worth_label": "Skip",
+   "mode": "Offline",
+   "place": "India",
+   "india": true,
+   "show": false
   },
   {
    "id": "5ad093da66a2",
@@ -3737,7 +4399,11 @@
    "priority": -16.0,
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-07",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "9a85830f39fd",
@@ -3758,7 +4424,11 @@
    "priority": -16.0,
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-23",
-   "notified": false
+   "notified": false,
+   "mode": "",
+   "place": "",
+   "india": null,
+   "show": false
   },
   {
    "id": "0b9d7ebc3056",
@@ -3779,7 +4449,11 @@
    "priority": -20.0,
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17",
-   "notified": false
+   "notified": false,
+   "mode": "Online",
+   "place": "",
+   "india": null,
+   "show": false
   }
  ]
 }
