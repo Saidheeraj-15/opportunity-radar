@@ -47,6 +47,7 @@ ol{list-style:none;margin:0;padding:0}
 .title:hover{text-decoration:underline;text-decoration-color:var(--teal);text-underline-offset:3px}
 .meta{margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.4rem .9rem;align-items:center;color:var(--muted);font-size:.9rem}
 .pill{font-weight:600;font-size:.82rem;padding:.12rem .65rem;border-radius:999px;background:var(--tint2);color:var(--ink)}
+.pill.where{background:transparent;border:1px solid var(--line)}
 .pill.go{background:var(--tint);color:var(--teal)}
 .pill.go:before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--teal);margin-right:.4rem}
 .pill.low{background:transparent;border:1px solid var(--line);color:var(--muted)}
@@ -85,7 +86,7 @@ dialog input{width:100%;font:inherit;padding:.6rem .8rem;border-radius:8px;borde
   <header>
     <div>
       <h1>Opportunity radar</h1>
-      <p class="sub">Semiconductor internships and events, ranked by fit and how hard they are to get.</p>
+      <p class="sub">Semiconductor and indoor photovoltaics (IPV) internships and events, ranked by fit and how hard they are to get.</p>
     </div>
     <button id="refresh" type="button" aria-label="Refresh">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg>
@@ -100,6 +101,8 @@ dialog input{width:100%;font:inherit;padding:.6rem .8rem;border-radius:8px;borde
     <button class="tab" data-kind="internship" aria-pressed="false">Internships</button>
     <button class="tab" data-kind="conference" aria-pressed="false">Events</button>
     <span class="spacer"></span>
+    <label for="mode" style="position:absolute;left:-9999px">Online or offline</label>
+    <select id="mode"><option value="all">Online and offline</option><option value="Online">Online</option><option value="ffline">Offline</option></select>
     <label for="sort" style="position:absolute;left:-9999px">Sort by</label>
     <select id="sort"><option value="priority">Best match</option><option value="deadline">Soonest first</option><option value="easy">Easiest first</option></select>
   </div>
@@ -128,7 +131,9 @@ dialog input{width:100%;font:inherit;padding:.6rem .8rem;border-radius:8px;borde
 </dialog>
 
 <script>
-const state={kind:"all",sort:"priority",limit:8};
+const state={kind:"all",sort:"priority",mode:"all",limit:8};
+const shown_=i=>i.show!==false&&(i.india||worthOf(i).l!=="Skip");
+const whereText=i=>[i.mode||"Mode not listed",i.place].filter(Boolean).join(" · ");
 let DATA=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -165,19 +170,19 @@ function row(i){
   const detail=[i.note?`<p>${esc(i.note)}</p>`:"",`<p>Worth score ${wo.w}/100 (fit ${i.fit}, difficulty ${i.difficulty}). Found via ${esc(i.source)}. Scores are estimates, so check the official page.</p>`].join("");
   return `<li class="item">${whenBlock(i)}
     <div><a class="title" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
-      <div class="meta"><span class="pill ${cls}">Worth ${verb}: ${wo.l}</span></div>
+      <div class="meta"><span class="pill where">${esc(whereText(i))}</span><span class="pill ${cls}">Worth ${verb}: ${wo.l}</span></div>
       <p class="why">${esc(reason(i))}</p>
       <details><summary>Details</summary>${detail}</details></div>
     <div class="fit"><b>${i.fit}%</b><small>fit</small></div></li>`;
 }
 function visible(){
-  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&worthOf(i).l!=="Skip");
+  let items=DATA.items.filter(i=>(state.kind==="all"||i.kind===state.kind)&&shown_(i)&&(state.mode==="all"||(i.mode||"").includes(state.mode)));
   const s=state.sort;
-  items.sort(s==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):s==="easy"?(a,b)=>a.difficulty-b.difficulty||b.fit-a.fit:(a,b)=>b.priority-a.priority);
+  items.sort(s==="deadline"?(a,b)=>(a.deadline||"9999").localeCompare(b.deadline||"9999"):s==="easy"?(a,b)=>a.difficulty-b.difficulty||b.fit-a.fit:(a,b)=>!!b.india-!!a.india||b.priority-a.priority);
   return items;
 }
 function render(){
-  const all=DATA.items.filter(i=>worthOf(i).l!=="Skip");
+  const all=DATA.items.filter(shown_);
   const act=all.filter(i=>worthOf(i).l==="Strong").length;
   const soon=all.filter(i=>i.deadline&&daysTo(i.deadline)>=0&&daysTo(i.deadline)<=7).length;
   $("#summary").innerHTML=all.length?`<b>${act}</b> strongly worth your time, <b>${soon}</b> with a date in the next 7 days.`:"";
@@ -198,6 +203,7 @@ function setData(j,msg){
   render();
 }
 document.querySelectorAll("[data-kind]").forEach(b=>b.onclick=()=>{state.kind=b.dataset.kind;state.limit=8;document.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+$("#mode").onchange=e=>{state.mode=e.target.value;state.limit=8;render()};
 $("#sort").onchange=e=>{state.sort=e.target.value;render()};
 $("#more").onclick=()=>{state.limit+=8;render()};
 
