@@ -32,3 +32,98 @@ items:
     fit: 55
     note: "Micron says most internships are posted late Aug to early Sep, with a smaller round from January to early April. Interns work May to August."
     text: "Micron university recruiting, India. Semiconductor internships, all paid."
+  - title: "TSMC DNA Internship 2027"
+    url: "https://careers.tsmc.com/en_US/careers/JobDetail/2027-TSMC-DNA-Internship/22835"
+    kind: internship
+    deadline: 2027-01-12
+    mode: "Offline"
+    place: "Taiwan"
+    india: false
+    fit: 80
+    difficulty: 70
+    note: "Mid-December early screening has passed. One job board lists 12 Jan 2027 as closing, a university notice says March. Apply before 12 Jan. 2028 graduates get priority."
+    text: "Summer 2027 semiconductor internship in Taiwan."
+  - title: "TIIP 2027: Taiwan International Internship Program (Academia Sinica)"
+    url: "https://opportunitiesguide.com/scholarships/tiip-internship/"
+    kind: internship
+    deadline: 2027-01-15
+    mode: "Offline"
+    place: "Taipei, Taiwan"
+    india: false
+    fit: 60
+    difficulty: 65
+    note: "Apply 28 Dec 2026 to 15 Jan 2027. June-July cohort exists. NT$30,000 a month. Two referees must submit by the deadline. Pick a devices or materials mentor."
+    text: "Paid two-month research internship."
+  - title: "JNCASR Summer Research Fellowship 2027"
+    url: "https://iitianvibes.com/blog/deadline-desk/jncasr-srfp-2027/"
+    kind: internship
+    deadline: 2027-01-15
+    mode: "Offline"
+    place: "Bengaluru, India"
+    india: true
+    fit: 60
+    difficulty: 50
+    note: "Apply on jncasr.ac.in by 15 Jan 2027. Two months between April and July, Rs 12,500 a month. Needs a teacher recommendation."
+    text: "Research fellowship."
+  - title: "University of Tokyo summer internship, Kashiwa (UTSIP) 2027"
+    url: "https://campuslifestyle.org/2026/11/20/university-of-tokyo-summer-internship-2027/"
+    kind: internship
+    deadline: 2027-01-13
+    mode: "Offline"
+    place: "Kashiwa, Japan"
+    india: false
+    fit: 50
+    difficulty: 70
+    note: "21 Jun to 6 Aug 2027, so it runs past July. Check eligibility on the official page."
+    text: "Undergraduate research internship."
+  - title: "NIMS Internship 2027 (materials research, Japan)"
+    url: "https://www.nims.go.jp/eng/hr-development/internship.html"
+    kind: internship
+    deadline: 2027-01-29
+    mode: "Offline"
+    place: "Tsukuba, Japan"
+    india: false
+    fit: 60
+    difficulty: 65
+    note: "Your host researcher must submit the documents by 29 Jan 2027, so contact one early."
+    text: "Materials science internship."
+  - title: "IIT Kanpur SURGE 2027"
+    url: "https://surge.iitk.ac.in"
+    kind: internship
+    mode: "Offline"
+    place: "Kanpur, India"
+    india: true
+    fit: 55
+    difficulty: 55
+    note: "2027 call not announced. Last cycle ran 2 to 22 Feb."
+    text: "Summer research."
+  - title: "IIT Madras Summer Fellowship 2027"
+    url: "https://ssp.iitm.ac.in"
+    kind: internship
+    mode: "Offline"
+    place: "Chennai, India"
+    india: true
+    fit: 55
+    difficulty: 60
+    note: "2027 call not announced. Last cycle closed about 2 Mar."
+    text: "Summer fellowship."
+  - title: "IIT Hyderabad SURE 2027"
+    url: "https://iith.ac.in"
+    kind: internship
+    mode: "Offline"
+    place: "Hyderabad, India"
+    india: true
+    fit: 55
+    difficulty: 55
+    note: "2027 call not announced. Last cycle ran 28 Feb to 14 Mar."
+    text: "Summer research."
+  - title: "IIT Gandhinagar SRIP 2027"
+    url: "https://srip.iitgn.ac.in"
+    kind: internship
+    mode: "Offline"
+    place: "Gandhinagar, India"
+    india: true
+    fit: 50
+    difficulty: 50
+    note: "2027 call not announced. Last cycle closed about 5 Mar."
+    text: "Summer research internship."
