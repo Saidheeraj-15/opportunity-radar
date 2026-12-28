@@ -19,3 +19,4 @@ sources:
   - {name: "Internshala: VLSI",          type: links, kind: internship, url: "https://internshala.com/internships/vlsi-internship/", verified: false}
   - {name: "Internshala: electronics",   type: links, kind: internship, url: "https://internshala.com/internships/electronics-internship", verified: false}
   - {name: "WikiCFP: semiconductor",     type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=semiconductor&year=f", verified: false}
+  - {name: "WikiCFP: photovoltaics",     type: links, kind: conference, url: "http://www.wikicfp.com/cfp/servlet/tool.search?q=photovoltaic&year=f", verified: false}
