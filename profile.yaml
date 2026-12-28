@@ -12,6 +12,11 @@ gate:   # an item must mention at least one of these, or it is dropped
   - schottky
   - mosfet
   - device physics
+  - photovoltaic
+  - indoor pv
+  - solar cell
+  - perovskite
+  - energy harvest
   - chip design
   - integrated circuit
 fit:
@@ -38,6 +43,12 @@ fit:
   semiconductor: 10
   cleanroom: 8
   fabrication: 8
+  indoor photovoltaic: 30
+  indoor pv: 30
+  photovoltaic: 20
+  solar cell: 18
+  perovskite: 15
+  energy harvest: 12
 off_profile:   # things that lower fit
   web developer: -25
   software engineer: -20
