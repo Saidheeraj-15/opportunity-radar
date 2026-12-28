@@ -231,7 +231,7 @@ def main():
             continue
         if "mode" not in i or not i.get("loc_checked") and "semiconductorcalendar.com/events/" in i["url"]:
             add_location(i, {})  # items saved before locations existed
-        i["show"] = visible(i, PROFILE)
+        i["show"] = i["source"].startswith("Pinned") or visible(i, PROFILE)
         keep.append(i)
     keep.sort(key=lambda i: -i["priority"])
 
