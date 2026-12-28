@@ -132,7 +132,7 @@ dialog input{width:100%;font:inherit;padding:.6rem .8rem;border-radius:8px;borde
 
 <script>
 const state={kind:"all",sort:"priority",mode:"all",limit:8};
-const shown_=i=>i.show!==false&&(i.india||worthOf(i).l!=="Skip");
+const shown_=i=>i.source.startsWith("Pinned")||(i.show!==false&&(i.india||worthOf(i).l!=="Skip"));
 const whereText=i=>[i.mode||"Mode not listed",i.place].filter(Boolean).join(" · ");
 let DATA=null;
 const $=s=>document.querySelector(s);
